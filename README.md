@@ -2,7 +2,7 @@
 
 **La democrazia nel mondo: dai dati alla conoscenza.**
 
-An interactive atlas of elections, parties and democracy, built on V-Dem and V-Party data. The interface is in Italian.
+An interactive atlas of elections, parties and democracy, built on V-Dem and V-Party data. The interface is in English and Italian.
 
 <!-- Add your link: [Open the website](https://USERNAME.github.io/REPOSITORY/) -->
 
