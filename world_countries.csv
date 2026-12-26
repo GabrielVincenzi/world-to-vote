@@ -1,0 +1,203 @@
+iso3,country_name,cow_code,vdem_country_id,vdem_first,vdem_last,entity_type,vparty_first,vparty_last,n_vparty_parties,n_vparty_elections,in_parlgov,in_vparty,tier,hos_role_parlgov,hos_form,show_on_world_map,layer_cutoff_vdem,e_regionpol_6C,e_regionpol,e_regiongeo
+AFG,Afghanistan,700.0,36,1789,2025,state,1965.0,2010.0,2.0,5.0,False,True,B,,separate_hos_not_elected,True,2025,6,8,14
+AGO,Angola,540.0,104,1900,2025,state,1975.0,2017.0,7.0,7.0,False,True,B,,hos_is_hog,True,2025,4,4,7
+ALB,Albania,339.0,12,1912,2025,state,1923.0,2017.0,23.0,21.0,False,True,B,,separate_hos_not_elected,True,2025,1,1,3
+ARE,United Arab Emirates,696.0,207,1971,2025,state,2006.0,2019.0,3.0,4.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,10
+ARG,Argentina,160.0,37,1789,2025,state,1912.0,2019.0,44.0,45.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+ARM,Armenia,371.0,105,1990,2025,state,1990.0,2018.0,24.0,8.0,False,True,B,,separate_hos_not_elected,True,2025,1,1,10
+AUS,Australia,900.0,67,1789,2025,state,1901.0,2019.0,17.0,46.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,15
+AUT,Austria,305.0,144,1789,2025,state,1919.0,2019.0,17.0,28.0,True,True,A,ceremonial,separate_hos_elected,True,2025,5,5,1
+AZE,Azerbaijan,373.0,106,1990,2025,state,1990.0,2015.0,9.0,6.0,False,True,B,,separate_hos_elected,True,2025,1,1,10
+BDI,Burundi,516.0,69,1916,2025,state,1961.0,2015.0,8.0,12.0,False,True,B,,separate_hos_elected,True,2025,4,4,8
+BDN,Baden,267.0,349,1789,1871,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+BEL,Belgium,211.0,148,1789,2025,state,1900.0,2019.0,27.0,38.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,1
+BEN,Benin,434.0,52,1900,2025,state,1947.0,2019.0,51.0,18.0,False,True,B,,hos_is_hog,True,2025,4,4,6
+BFA,Burkina Faso,439.0,54,1919,2025,state,1948.0,2015.0,24.0,14.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,6
+BGD,Bangladesh,771.0,24,1971,2025,state,1973.0,2018.0,11.0,11.0,False,True,B,,separate_hos_not_elected,True,2025,6,8,14
+BGR,Bulgaria,355.0,152,1878,2025,state,1901.0,2017.0,50.0,35.0,True,True,A,ceremonial,separate_hos_elected,True,2025,1,1,4
+BHR,Bahrain,692.0,146,1900,2025,state,2002.0,2014.0,6.0,4.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,10
+BIH,Bosnia and Herzegovina,346.0,150,1992,2025,state,1996.0,2018.0,24.0,8.0,False,True,B,,separate_hos_elected,True,2025,1,1,3
+BLR,Belarus,370.0,107,1990,2025,state,1990.0,2019.0,7.0,8.0,False,True,B,,separate_hos_elected,True,2025,1,1,4
+BOL,Bolivia,145.0,25,1825,2025,state,1900.0,2019.0,45.0,36.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+BRA,Brazil,140.0,19,1789,2025,state,1945.0,2018.0,25.0,20.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+BRB,Barbados,53.0,147,1900,2025,state,1946.0,2018.0,8.0,16.0,False,True,B,,separate_hos_not_elected,True,2025,2,10,19
+BRW,Brunswick,,363,1789,1867,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+BTN,Bhutan,760.0,53,1900,2025,state,2008.0,2013.0,2.0,2.0,False,True,B,,separate_hos_not_elected,True,2025,6,8,14
+BVR,Bavaria,245.0,350,1789,1871,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+BWA,Botswana,571.0,68,1900,2025,state,1965.0,2019.0,6.0,12.0,False,True,B,,hos_is_hog,True,2025,4,4,9
+CAF,Central African Republic,482.0,71,1920,2025,state,1946.0,2016.0,14.0,15.0,False,True,B,,separate_hos_elected,True,2025,4,4,7
+CAN,Canada,20.0,66,1841,2025,state,1900.0,2019.0,11.0,35.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,16
+CHE,Switzerland,225.0,6,1798,2025,state,1902.0,2019.0,11.0,33.0,True,True,A,collective,hos_is_hog,True,2025,5,5,1
+CHL,Chile,155.0,72,1789,2025,state,1915.0,2017.0,36.0,23.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+CHN,China,710.0,110,1789,2025,state,1954.0,2013.0,1.0,12.0,False,True,B,,separate_hos_not_elected,True,2025,6,6,12
+CIV,Ivory Coast,437.0,64,1900,2025,state,1946.0,2016.0,6.0,16.0,False,True,B,,separate_hos_elected,True,2025,4,4,6
+CMR,Cameroon,471.0,108,1961,2025,state,1964.0,2013.0,9.0,11.0,False,True,B,,separate_hos_elected,True,2025,4,4,7
+COD,Democratic Republic of the Congo,490.0,111,1900,2025,state,1960.0,2011.0,21.0,10.0,False,True,B,,separate_hos_elected,True,2025,4,4,7
+COG,Republic of the Congo,484.0,112,1903,2025,state,1957.0,2017.0,15.0,16.0,False,True,B,,separate_hos_elected,True,2025,4,4,7
+COL,Colombia,100.0,15,1789,2025,state,1931.0,2018.0,13.0,32.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+COM,Comoros,581.0,153,1900,2025,state,1972.0,2015.0,27.0,10.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+CPV,Cape Verde,402.0,70,1900,2025,state,1973.0,2016.0,5.0,10.0,False,True,B,,separate_hos_elected,True,2025,4,4,6
+CRI,Costa Rica,94.0,73,1838,2025,state,1902.0,2018.0,48.0,39.0,False,True,B,,hos_is_hog,True,2025,2,2,17
+CUB,Cuba,40.0,155,1789,2025,state,1904.0,2013.0,35.0,36.0,False,True,B,,separate_hos_not_elected,True,2025,2,2,19
+CYP,Cyprus,352.0,156,1900,2025,state,1960.0,2016.0,13.0,11.0,True,True,A,presidential,hos_is_hog,True,2025,5,5,10
+CZE,Czechia,316.0,157,1918,2025,state,1920.0,2017.0,39.0,22.0,True,True,A,ceremonial,separate_hos_elected,True,2025,1,1,4
+DDR,German Democratic Republic,265.0,137,1949,1990,historical,1949.0,1990.0,7.0,11.0,False,True,B,,separate_hos_not_elected,False,2025,1,1,1
+DEU,Germany,255.0,77,1789,2025,state,1903.0,2017.0,23.0,31.0,True,True,A,ceremonial,separate_hos_elected,True,2025,5,5,1
+DJI,Djibouti,522.0,113,1900,2025,state,1957.0,2018.0,20.0,12.0,False,True,B,,separate_hos_elected,True,2025,4,4,8
+DNK,Denmark,390.0,158,1789,2025,state,1901.0,2019.0,15.0,43.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,2
+DOM,Dominican Republic,42.0,114,1789,2025,state,1924.0,2016.0,15.0,22.0,False,True,B,,hos_is_hog,True,2025,2,2,19
+DZA,Algeria,615.0,103,1900,2025,state,1962.0,2017.0,10.0,10.0,False,True,B,,separate_hos_elected,True,2025,3,3,5
+ECU,Ecuador,130.0,75,1830,2025,state,1947.0,2017.0,39.0,22.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+EGY,Egypt,651.0,13,1789,2025,state,1923.0,2015.0,18.0,23.0,False,True,B,,separate_hos_elected,True,2025,3,3,5
+ERI,Eritrea,531.0,115,1900,2025,state,1992.0,2017.0,1.0,6.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+ESP,Spain,230.0,96,1789,2025,state,1901.0,2019.0,52.0,30.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,3
+EST,Estonia,366.0,161,1918,2025,state,1918.0,2019.0,41.0,18.0,True,True,A,ceremonial,separate_hos_not_elected,True,2025,1,1,2
+ETH,Ethiopia,530.0,38,1789,2025,state,1957.0,2015.0,5.0,12.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,8
+FIN,Finland,375.0,163,1809,2025,state,1907.0,2019.0,16.0,38.0,True,True,A,semi_presidential,separate_hos_elected,True,2025,5,5,2
+FJI,Fiji,950.0,162,1900,2025,state,1966.0,2018.0,18.0,12.0,False,True,B,,separate_hos_not_elected,True,2025,6,9,15
+FRA,France,220.0,76,1789,2025,state,1902.0,2017.0,35.0,28.0,True,True,A,semi_presidential,separate_hos_elected,True,2025,5,5,1
+GAB,Gabon,481.0,116,1910,2025,state,1952.0,2018.0,12.0,14.0,False,True,B,,hos_is_hog,True,2025,4,4,7
+GBR,United Kingdom,200.0,101,1789,2025,state,1900.0,2019.0,9.0,30.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,2
+GEO,Georgia,372.0,118,1990,2025,state,1990.0,2016.0,23.0,9.0,False,True,B,,separate_hos_not_elected,True,2025,1,1,10
+GHA,Ghana,452.0,7,1902,2025,state,1951.0,2016.0,14.0,13.0,False,True,B,,hos_is_hog,True,2025,4,4,6
+GIN,Guinea,438.0,63,1900,2025,state,1952.0,2013.0,11.0,9.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,6
+GMB,The Gambia,420.0,117,1900,2025,state,1947.0,2017.0,17.0,16.0,False,True,B,,hos_is_hog,True,2025,4,4,6
+GNB,Guinea-Bissau,404.0,119,1900,2025,state,1972.0,2019.0,14.0,12.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,6
+GNQ,Equatorial Guinea,411.0,160,1900,2025,state,1968.0,2017.0,12.0,10.0,False,True,B,,hos_is_hog,True,2025,4,4,7
+GRC,Greece,350.0,164,1822,2025,state,1902.0,2019.0,63.0,38.0,True,True,A,ceremonial,separate_hos_not_elected,True,2025,5,5,3
+GTM,Guatemala,90.0,78,1789,2025,state,1923.0,2019.0,50.0,29.0,False,True,B,,hos_is_hog,True,2025,2,2,17
+GUY,Guyana,110.0,166,1900,2025,state,1947.0,2015.0,13.0,15.0,False,True,B,,hos_is_hog,True,2025,2,10,18
+HDM,Hesse-Darmstadt,275.0,359,1789,1871,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+HKG,Hong Kong,,167,1900,2025,contested_or_territory,1991.0,2016.0,21.0,9.0,False,True,B,,hos_is_hog,True,2025,6,6,12
+HKS,Hesse-Kassel,273.0,358,1789,1866,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+HND,Honduras,91.0,27,1838,2025,state,1916.0,2017.0,8.0,27.0,False,True,B,,hos_is_hog,True,2025,2,2,17
+HRG,Hamburg,,362,1789,1867,historical,,,,,False,False,C,,hos_is_hog,False,2025,5,5,1
+HRV,Croatia,344.0,154,1941,2025,state,1992.0,2016.0,31.0,8.0,True,True,A,ceremonial,separate_hos_elected,True,2025,1,1,3
+HTI,Haiti,41.0,26,1789,2025,state,1957.0,2015.0,23.0,13.0,False,True,B,,separate_hos_not_elected,True,2025,2,2,19
+HUN,Hungary,310.0,210,1789,2025,state,1920.0,2018.0,31.0,27.0,True,True,A,ceremonial,separate_hos_not_elected,True,2025,1,1,4
+HVR,Hanover,240.0,357,1789,1866,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+IDN,Indonesia,850.0,56,1800,2025,state,1917.0,2019.0,21.0,18.0,False,True,B,,hos_is_hog,True,2025,6,7,13
+IND,India,750.0,39,1789,2025,state,1920.0,2019.0,29.0,23.0,False,True,B,,separate_hos_not_elected,True,2025,6,8,14
+IRL,Ireland,205.0,81,1919,2025,state,1921.0,2016.0,14.0,29.0,True,True,A,ceremonial,separate_hos_elected,True,2025,5,5,2
+IRN,Iran,630.0,79,1789,2025,state,1943.0,2016.0,32.0,20.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,14
+IRQ,Iraq,645.0,80,1920,2025,state,1925.0,2018.0,42.0,20.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,10
+ISL,Iceland,395.0,168,1900,2025,state,1916.0,2017.0,29.0,31.0,True,True,A,ceremonial,separate_hos_elected,True,2025,5,5,2
+ISR,Israel,666.0,169,1948,2025,state,1949.0,2019.0,31.0,21.0,True,True,A,ceremonial,separate_hos_not_elected,True,2025,3,3,10
+ITA,Italy,325.0,82,1861,2025,state,1900.0,2018.0,63.0,28.0,True,True,A,ceremonial,separate_hos_not_elected,True,2025,5,5,3
+JAM,Jamaica,51.0,120,1900,2025,state,1944.0,2016.0,3.0,17.0,False,True,B,,separate_hos_not_elected,True,2025,2,10,19
+JOR,Jordan,663.0,83,1922,2025,state,1954.0,2013.0,10.0,9.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,10
+JPN,Japan,740.0,9,1789,2025,state,1902.0,2017.0,43.0,42.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,6,6,12
+KAZ,Kazakhstan,705.0,121,1990,2025,state,1990.0,2016.0,15.0,8.0,False,True,B,,separate_hos_elected,True,2025,1,1,11
+KEN,Kenya,501.0,40,1900,2025,state,1961.0,2017.0,27.0,14.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+KGZ,Kyrgyzstan,703.0,122,1990,2025,state,1990.0,2015.0,18.0,7.0,False,True,B,,hos_is_hog,True,2025,1,1,11
+KHM,Cambodia,811.0,55,1900,2025,state,1946.0,2018.0,13.0,16.0,False,True,B,,separate_hos_not_elected,True,2025,6,7,13
+KOR,South Korea,732.0,42,1789,2025,state,1948.0,2016.0,40.0,20.0,False,True,B,,hos_is_hog,True,2025,6,6,12
+KWT,Kuwait,690.0,171,1789,2025,state,1961.0,2013.0,13.0,16.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,10
+LAO,Laos,812.0,123,1900,2025,state,1946.0,2016.0,13.0,15.0,False,True,B,,separate_hos_not_elected,True,2025,6,7,13
+LBN,Lebanon,660.0,44,1918,2025,state,1943.0,2018.0,26.0,15.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,10
+LBR,Liberia,450.0,86,1821,2025,state,1955.0,2017.0,18.0,8.0,False,True,B,,hos_is_hog,True,2025,4,4,6
+LBY,Libya,620.0,124,1789,2025,state,1971.0,2014.0,4.0,4.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,5
+LKA,Sri Lanka,780.0,131,1900,2025,state,1947.0,2015.0,21.0,14.0,False,True,B,,hos_is_hog,True,2025,6,8,14
+LSO,Lesotho,570.0,85,1900,2025,state,1960.0,2017.0,13.0,14.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,9
+LTU,Lithuania,368.0,173,1918,2025,state,1920.0,2016.0,26.0,12.0,True,True,A,semi_presidential,separate_hos_elected,True,2025,1,1,2
+LUX,Luxembourg,212.0,174,1815,2025,state,1915.0,2013.0,21.0,25.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,1
+LVA,Latvia,367.0,84,1920,2025,state,1920.0,2018.0,45.0,15.0,True,True,A,ceremonial,separate_hos_not_elected,True,2025,1,1,2
+MAR,Morocco,600.0,90,1789,2025,state,1963.0,2016.0,16.0,10.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,5
+MCL,Mecklenburg Schwerin,280.0,360,1789,1867,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+MDA,Moldova,359.0,126,1990,2025,state,1990.0,2019.0,20.0,9.0,False,True,B,,separate_hos_elected,True,2025,1,1,4
+MDG,Madagascar,580.0,125,1817,2025,state,1960.0,2019.0,19.0,13.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,8
+MDN,Modena,332.0,351,1789,1859,historical,,,,,False,False,C,,hos_is_hog,False,2025,5,5,3
+MDV,Maldives,781.0,88,1900,2025,state,1969.0,2019.0,11.0,9.0,False,True,B,,hos_is_hog,True,2025,6,8,14
+MEX,Mexico,70.0,3,1789,2025,state,1940.0,2018.0,14.0,27.0,False,True,B,,hos_is_hog,True,2025,2,2,17
+MKD,North Macedonia,343.0,176,1991,2025,state,1994.0,2016.0,17.0,8.0,False,True,B,,separate_hos_elected,True,2025,1,1,3
+MLI,Mali,432.0,28,1900,2025,state,1947.0,2013.0,12.0,16.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,6
+MLT,Malta,338.0,178,1900,2025,state,1921.0,2013.0,11.0,23.0,True,True,A,ceremonial,separate_hos_not_elected,True,2025,5,5,3
+MMR,Burma/Myanmar,775.0,10,1789,2025,state,1922.0,2015.0,31.0,21.0,False,True,B,,separate_hos_not_elected,True,2025,6,7,13
+MNE,Montenegro,341.0,183,1789,2025,state,1906.0,2016.0,30.0,9.0,False,True,B,,separate_hos_elected,True,2025,1,1,3
+MNG,Mongolia,712.0,89,1911,2025,state,1951.0,2016.0,14.0,19.0,False,True,B,,separate_hos_elected,True,2025,1,1,12
+MOZ,Mozambique,541.0,57,1900,2025,state,1977.0,2019.0,4.0,8.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+MRT,Mauritania,435.0,65,1904,2025,state,1946.0,2013.0,16.0,13.0,False,True,B,,separate_hos_elected,True,2025,4,4,6
+MUS,Mauritius,590.0,180,1900,2025,state,1953.0,2019.0,31.0,15.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,8
+MWI,Malawi,553.0,87,1900,2025,state,1956.0,2019.0,12.0,15.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+MYS,Malaysia,820.0,177,1900,2025,state,1955.0,2018.0,33.0,15.0,False,True,B,,separate_hos_not_elected,True,2025,6,7,13
+NAM,Namibia,565.0,127,1900,2025,state,1926.0,2019.0,10.0,19.0,False,True,B,,hos_is_hog,True,2025,4,4,9
+NER,Niger,436.0,60,1922,2025,state,1952.0,2016.0,14.0,14.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,6
+NGA,Nigeria,475.0,45,1914,2025,state,1923.0,2019.0,25.0,19.0,False,True,B,,hos_is_hog,True,2025,4,4,6
+NIC,Nicaragua,93.0,59,1838,2025,state,1916.0,2016.0,21.0,23.0,False,True,B,,hos_is_hog,True,2025,2,2,17
+NLD,Netherlands,210.0,91,1789,2025,state,1901.0,2017.0,19.0,32.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,1
+NOR,Norway,385.0,186,1789,2025,state,1900.0,2017.0,18.0,32.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,2
+NPL,Nepal,790.0,58,1789,2025,state,1959.0,2017.0,11.0,11.0,False,True,B,,separate_hos_not_elected,True,2025,6,8,14
+NSS,Nassau,,366,1806,1866,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+NZL,New Zealand,920.0,185,1841,2025,state,1902.0,2017.0,15.0,38.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,15
+OLD,Oldenburg,,364,1789,1867,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+OMN,Oman,698.0,187,1789,2025,state,1991.0,2019.0,1.0,9.0,False,True,B,,hos_is_hog,True,2025,3,3,10
+PAK,Pakistan,770.0,29,1947,2025,state,1970.0,2018.0,12.0,11.0,False,True,B,,separate_hos_not_elected,True,2025,6,8,14
+PAN,Panama,95.0,92,1903,2025,state,1918.0,2019.0,35.0,24.0,False,True,B,,hos_is_hog,True,2025,2,2,17
+PER,Peru,135.0,30,1789,2025,state,1931.0,2016.0,42.0,14.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+PHL,Philippines,840.0,46,1900,2025,state,1907.0,2019.0,29.0,34.0,False,True,B,,hos_is_hog,True,2025,6,7,13
+PNG,Papua New Guinea,910.0,93,1900,2025,state,1977.0,2017.0,23.0,9.0,False,True,B,,separate_hos_not_elected,True,2025,6,9,15
+POL,Poland,290.0,17,1789,2025,state,1919.0,2019.0,51.0,26.0,True,True,A,semi_presidential,separate_hos_elected,True,2025,1,1,4
+PPS,Papal States,327.0,361,1789,1870,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,3
+PRK,North Korea,731.0,41,1945,2025,state,1948.0,2019.0,1.0,14.0,False,True,B,,separate_hos_not_elected,True,2025,6,6,12
+PRM,Parma,335.0,352,1789,1859,historical,,,,,False,False,C,,hos_is_hog,False,2025,5,5,3
+PRT,Portugal,235.0,21,1789,2025,state,1900.0,2019.0,23.0,41.0,True,True,A,semi_presidential,separate_hos_elected,True,2025,5,5,3
+PRY,Paraguay,150.0,189,1811,2025,state,1960.0,2018.0,10.0,17.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+PSB,Palestine/British Mandate,,209,1918,1948,historical,,,,,False,False,C,,hos_is_hog,False,2025,3,3,10
+PSE,Palestine/West Bank,,128,1948,2025,contested_or_territory,1996.0,2006.0,3.0,2.0,False,True,B,,separate_hos_elected,True,2025,3,3,10
+PSG,Palestine/Gaza,,138,1948,2025,contested_or_territory,,,,,False,False,C,,hos_is_hog,True,2025,3,3,10
+QAT,Qatar,694.0,94,1900,2025,state,,,,,False,False,C,,separate_hos_not_elected,True,2025,3,3,10
+ROU,Romania,360.0,190,1789,2025,state,1911.0,2016.0,51.0,30.0,True,True,A,semi_presidential,separate_hos_elected,True,2025,1,1,4
+RUS,Russia,365.0,11,1789,2025,state,1906.0,2016.0,27.0,23.0,False,True,B,,separate_hos_elected,True,2025,1,1,4
+RWA,Rwanda,517.0,129,1916,2025,state,1961.0,2018.0,8.0,13.0,False,True,B,,separate_hos_elected,True,2025,4,4,8
+SAU,Saudi Arabia,670.0,197,1789,2025,state,,,,,False,False,C,,separate_hos_not_elected,True,2025,3,3,10
+SAX,Saxe-Weimar-Eisenach,,365,1809,1867,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+SDN,Sudan,625.0,33,1900,2025,state,1948.0,2015.0,12.0,15.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,5
+SEN,Senegal,433.0,31,1904,2025,state,1946.0,2017.0,17.0,16.0,False,True,B,,separate_hos_elected,True,2025,4,4,6
+SGP,Singapore,830.0,200,1867,2025,state,1948.0,2015.0,23.0,17.0,False,True,B,,separate_hos_elected,True,2025,6,7,13
+SLB,Solomon Islands,940.0,203,1900,2025,state,1976.0,2019.0,19.0,11.0,False,True,B,,separate_hos_not_elected,True,2025,6,9,15
+SLE,Sierra Leone,451.0,95,1900,2025,state,1951.0,2018.0,11.0,13.0,False,True,B,,hos_is_hog,True,2025,4,4,6
+SLV,El Salvador,92.0,22,1838,2025,state,1928.0,2018.0,20.0,30.0,False,True,B,,hos_is_hog,True,2025,2,2,17
+SML,Somaliland,,139,1900,2025,contested_or_territory,1959.0,2005.0,4.0,2.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+SOM,Somalia,520.0,130,1900,2025,state,1956.0,1984.0,10.0,7.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,8
+SPD,Piedmont-Sardinia,,373,1789,1861,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,3
+SRB,Serbia,345.0,198,1804,2025,state,1903.0,2016.0,71.0,32.0,False,True,B,,separate_hos_elected,True,2025,1,1,3
+SSD,South Sudan,626.0,32,2011,2025,state,,,,,False,False,C,,hos_is_hog,True,2025,4,4,8
+STP,Sao Tome and Principe,403.0,196,1900,2025,state,1975.0,2014.0,6.0,10.0,False,True,B,,separate_hos_elected,True,2025,4,4,7
+SUR,Suriname,115.0,4,1900,2025,state,1949.0,2015.0,41.0,16.0,False,True,B,,hos_is_hog,True,2025,2,10,18
+SVK,Slovakia,317.0,201,1939,2025,state,1994.0,2016.0,25.0,7.0,True,True,A,ceremonial,separate_hos_elected,True,2025,1,1,4
+SVN,Slovenia,349.0,202,1989,2025,state,1990.0,2018.0,19.0,9.0,True,True,A,ceremonial,separate_hos_elected,True,2025,1,1,3
+SWE,Sweden,380.0,5,1789,2025,state,1902.0,2018.0,13.0,36.0,True,True,A,monarchy,separate_hos_not_elected,True,2025,5,5,2
+SWZ,Eswatini,572.0,132,1900,2025,state,1964.0,2013.0,6.0,11.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,9
+SXN,Saxony,269.0,353,1789,1867,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+SYC,Seychelles,591.0,199,1903,2025,state,1967.0,2016.0,4.0,13.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+SYR,Syria,652.0,97,1918,2025,state,1947.0,2016.0,16.0,17.0,False,True,B,,hos_is_hog,True,2025,3,3,10
+TCD,Chad,483.0,109,1920,2025,state,1952.0,2011.0,20.0,10.0,False,True,B,,separate_hos_elected,True,2025,4,4,7
+TGO,Togo,461.0,134,1916,2025,state,1946.0,2018.0,17.0,18.0,False,True,B,,separate_hos_not_elected,True,2025,4,4,6
+THA,Thailand,800.0,49,1789,2025,state,1933.0,2019.0,34.0,22.0,False,True,B,,separate_hos_not_elected,True,2025,6,7,13
+TJK,Tajikistan,702.0,133,1990,2025,state,1990.0,2015.0,5.0,6.0,False,True,B,,hos_is_hog,True,2025,1,1,11
+TKM,Turkmenistan,701.0,136,1990,2025,state,1990.0,2018.0,7.0,7.0,False,True,B,,hos_is_hog,True,2025,1,1,11
+TLS,Timor-Leste,860.0,74,1900,2025,state,2001.0,2018.0,13.0,5.0,False,True,B,,separate_hos_elected,True,2025,6,7,13
+TSC,Tuscany,337.0,354,1789,1861,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,3
+TTO,Trinidad and Tobago,52.0,135,1900,2025,state,1946.0,2015.0,14.0,17.0,False,True,B,,separate_hos_not_elected,True,2025,2,10,19
+TUN,Tunisia,616.0,98,1789,2025,state,1956.0,2019.0,12.0,16.0,False,True,B,,separate_hos_elected,True,2025,3,3,5
+TUR,Türkiye,640.0,99,1789,2025,state,1927.0,2018.0,26.0,24.0,True,True,A,presidential,hos_is_hog,True,2025,3,3,10
+TWN,Taiwan,713.0,48,1900,2025,contested_or_territory,1969.0,2016.0,7.0,18.0,False,True,B,,separate_hos_elected,True,2025,6,6,12
+TWS,Two Sicilies,329.0,356,1789,1860,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,3
+TZA,Tanzania,510.0,47,1914,2025,state,1959.0,2015.0,8.0,13.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+UGA,Uganda,500.0,50,1900,2025,state,1958.0,2016.0,8.0,11.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+UKR,Ukraine,369.0,100,1990,2025,state,1990.0,2019.0,25.0,9.0,False,True,B,,separate_hos_elected,True,2025,1,1,4
+URY,Uruguay,165.0,102,1825,2025,state,1916.0,2019.0,9.0,25.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+USA,United States of America,2.0,20,1789,2025,state,1900.0,2018.0,4.0,60.0,False,True,B,,hos_is_hog,True,2025,5,5,16
+UZB,Uzbekistan,704.0,140,1789,2025,state,1990.0,2019.0,7.0,7.0,False,True,B,,hos_is_hog,True,2025,1,1,11
+VDR,Republic of Vietnam,817.0,35,1802,1975,historical,1956.0,1971.0,8.0,6.0,False,True,B,,separate_hos_elected,False,2025,6,7,13
+VEN,Venezuela,101.0,51,1789,2025,state,1946.0,2015.0,22.0,16.0,False,True,B,,hos_is_hog,True,2025,2,2,18
+VNM,Vietnam,816.0,34,1945,2025,state,1946.0,2016.0,7.0,14.0,False,True,B,,separate_hos_not_elected,True,2025,6,7,13
+VUT,Vanuatu,935.0,206,1900,2025,state,1975.0,2016.0,14.0,12.0,False,True,B,,separate_hos_not_elected,True,2025,6,9,15
+WRG,Würtemberg,271.0,355,1789,1871,historical,,,,,False,False,C,,separate_hos_not_elected,False,2025,5,5,1
+XKX,Kosovo,347.0,43,1999,2025,contested_or_territory,2001.0,2019.0,22.0,7.0,False,True,B,,separate_hos_not_elected,True,2025,1,1,3
+YEM,Yemen,679.0,14,1789,2025,state,1971.0,2003.0,5.0,5.0,False,True,B,,separate_hos_not_elected,True,2025,3,3,10
+YMD,South Yemen,680.0,23,1900,1990,historical,1970.0,1986.0,2.0,4.0,False,True,B,,separate_hos_not_elected,False,2025,3,3,10
+ZAF,South Africa,560.0,8,1900,2025,state,1910.0,2019.0,20.0,26.0,False,True,B,,hos_is_hog,True,2025,4,4,9
+ZMB,Zambia,551.0,61,1911,2025,state,1954.0,2016.0,15.0,15.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+ZWE,Zimbabwe,552.0,62,1900,2025,state,1920.0,2018.0,32.0,25.0,False,True,B,,hos_is_hog,True,2025,4,4,8
+ZZB,Zanzibar,511.0,236,1856,2025,contested_or_territory,1957.0,2010.0,6.0,13.0,False,True,B,,hos_is_hog,True,2025,4,4,8
