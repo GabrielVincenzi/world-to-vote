@@ -1063,150 +1063,1005 @@
         }
 
         /* Nuova struttura: barra in alto, mappa a tutta larghezza, linea del tempo */
-        .app{flex-direction:column}
-        .stage{flex:1;min-height:0;display:flex;position:relative;overflow:hidden}
-        .top{position:relative;z-index:8;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:10px 16px;border-bottom:2px solid #000;background:#fff}
-        .top h1{font-size:32px;white-space:nowrap}
-        .bt{font:inherit;font-size:13px;font-weight:700;height:38px;padding:0 12px;border:2px solid #000;border-radius:0;background:#fff;color:#000;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
-        .bt.on{background:#000;color:#fff}
-        .bt:focus-visible,.mc:focus-visible,.ind:focus-visible{outline:3px solid #000;outline-offset:2px}
-        .bt i,.mc i{width:12px;height:12px;border:1.5px solid #000;flex:none}
-        .pick{display:flex}
-        .pick .bt+.bt{margin-left:-2px}
-        .pick .main{min-width:280px;box-shadow:3px 3px 0 var(--c)}
-        .right{margin-left:auto;display:flex;gap:8px}
-        .scrim{position:fixed;inset:0;z-index:7}
-        .menu{position:absolute;top:calc(100% + 8px);left:16px;z-index:9;display:grid;grid-template-columns:230px 340px;width:min(574px,calc(100% - 32px));max-height:min(470px,70vh);border:2px solid #000;background:#fff;box-shadow:8px 8px 0 #000}
-        .menu>div{overflow-y:auto;padding:8px;min-width:0}
-        .menu>div+div{border-left:2px solid #000}
-        .mc{font:inherit;font-size:13px;font-weight:600;width:100%;display:flex;align-items:center;gap:8px;text-align:left;padding:9px 8px;background:#fff;color:#000;border:1.5px solid transparent;cursor:pointer}
-        .mc.on{border-color:#000;box-shadow:3px 3px 0 var(--c)}
-        .info{position:absolute;top:calc(100% + 8px);left:16px;z-index:9;max-width:320px;border:2px solid #000;background:#fff;box-shadow:5px 5px 0 #000;padding:12px;font-size:13px}
-        .time{position:relative;z-index:3;border-top:2px solid #000;background:#fff;padding:8px 16px 4px}
-        .time b{width:44px;font-size:18px}
-        .ticks{position:relative;height:14px;margin:0 54px 0 87px;font-size:10px;color:var(--mut)}
-        .ticks span{position:absolute;transform:translateX(-50%)}
-        .mapw svg{z-index:1;background:transparent}
-        .yr{left:68%;right:auto;top:auto;bottom:4px;z-index:0}
-        .app.sel .yr{display:none}
-        .leg,.mv{z-index:2}
-        @media(max-width:900px){.right{margin-left:0}.pick .main{min-width:0}.menu{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.top h1{width:100%}}
-        .fx{pointer-events:none}
-        .mapw .fx path{transition:none}
-        .mapw .fx path.trk{fill:none;stroke:#000}
-        .mapw .fx .veh path{fill:#000;stroke:none}
-        .app.sel .mv{display:none}
-        .crumb{font-size:15px}
-        .story{flex:1;min-width:0;overflow-y:auto;background:#fff;color:#000}
-        .chs{position:sticky;top:0;z-index:3;display:flex;gap:6px;overflow-x:auto;padding:6px 16px;height:52px;background:#fff;border-bottom:2px solid #000}
-        .chs .bt{flex:none}
-        .tell{display:grid;grid-template-columns:minmax(260px,36%) 1fr;align-items:start}
-        .step{min-height:calc(var(--h,600px) * .75);display:flex;align-items:center;padding:16px}
-        .step>div{border:2px solid #000;background:#fff;padding:18px;box-shadow:6px 6px 0 #000;opacity:.4;transition:opacity .3s;width:100%}
-        .step.on>div{opacity:1}
-        .step h3{font-family:'Instrument Serif',serif;font-size:34px;font-weight:400;line-height:1.05;margin:0 0 8px}
-        .fig{position:sticky;top:52px;height:calc(var(--h,600px) - 52px);display:flex;flex-direction:column;padding:16px;min-width:0}
-        .art{flex:1;min-height:0;width:100%;font-size:13px;font-weight:600}
-        .dot{transition:transform .8s,opacity .4s,fill .6s;cursor:pointer}
-        .draw{stroke-dasharray:1;animation:draw 1.6s ease both}
-        @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-        .cards{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-        .lg{display:flex;flex-wrap:wrap;gap:6px;max-height:90px;overflow:auto}
-        .lg button{font:inherit;font-size:12px;font-weight:600;background:#fff;border:2px solid #000;padding:3px 7px;display:flex;gap:6px;align-items:center;cursor:pointer}
-        .lg button[aria-pressed=true]{box-shadow:3px 3px 0 #000}
-        .lg i{width:10px;height:10px;border:1px solid #000}
-        .story .panel.ex{position:static;width:auto;height:auto;overflow:visible;border:0;border-top:2px solid #000;max-width:none}
-        @media(max-width:900px){.tell{display:flex;flex-direction:column;align-items:stretch}.fig{order:-1;height:calc(var(--h,600px) * .5);background:#fff;z-index:2;border-bottom:2px solid #000}}
-        @media(prefers-reduced-motion:reduce){.dot,.draw,.step>div{transition:none;animation:none}}
+        .app {
+            flex-direction: column
+        }
+
+        .stage {
+            flex: 1;
+            min-height: 0;
+            display: flex;
+            position: relative;
+            overflow: hidden
+        }
+
+        .top {
+            position: relative;
+            z-index: 8;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px 14px;
+            padding: 10px 16px;
+            border-bottom: 2px solid #000;
+            background: #fff
+        }
+
+        .top h1 {
+            font-size: 32px;
+            white-space: nowrap
+        }
+
+        .bt {
+            font: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            height: 38px;
+            padding: 0 12px;
+            border: 2px solid #000;
+            border-radius: 0;
+            background: #fff;
+            color: #000;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .bt.on {
+            background: #000;
+            color: #fff
+        }
+
+        .bt:focus-visible,
+        .mc:focus-visible,
+        .ind:focus-visible {
+            outline: 3px solid #000;
+            outline-offset: 2px
+        }
+
+        .bt i,
+        .mc i {
+            width: 12px;
+            height: 12px;
+            border: 1.5px solid #000;
+            flex: none
+        }
+
+        .pick {
+            display: flex
+        }
+
+        .pick .bt+.bt {
+            margin-left: -2px
+        }
+
+        .pick .main {
+            min-width: 280px;
+            box-shadow: 3px 3px 0 var(--c)
+        }
+
+        .right {
+            margin-left: auto;
+            display: flex;
+            gap: 8px
+        }
+
+        .scrim {
+            position: fixed;
+            inset: 0;
+            z-index: 7
+        }
+
+        .menu {
+            position: absolute;
+            top: calc(100% + 8px);
+            left: 16px;
+            z-index: 9;
+            display: grid;
+            grid-template-columns: 230px 340px;
+            width: min(574px, calc(100% - 32px));
+            max-height: min(470px, 70vh);
+            border: 2px solid #000;
+            background: #fff;
+            box-shadow: 8px 8px 0 #000
+        }
+
+        .menu>div {
+            overflow-y: auto;
+            padding: 8px;
+            min-width: 0
+        }
+
+        .menu>div+div {
+            border-left: 2px solid #000
+        }
+
+        .mc {
+            font: inherit;
+            font-size: 13px;
+            font-weight: 600;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-align: left;
+            padding: 9px 8px;
+            background: #fff;
+            color: #000;
+            border: 1.5px solid transparent;
+            cursor: pointer
+        }
+
+        .mc.on {
+            border-color: #000;
+            box-shadow: 3px 3px 0 var(--c)
+        }
+
+        .info {
+            position: absolute;
+            top: calc(100% + 8px);
+            left: 16px;
+            z-index: 9;
+            max-width: 320px;
+            border: 2px solid #000;
+            background: #fff;
+            box-shadow: 5px 5px 0 #000;
+            padding: 12px;
+            font-size: 13px
+        }
+
+        .time {
+            position: relative;
+            z-index: 3;
+            border-top: 2px solid #000;
+            background: #fff;
+            padding: 8px 16px 4px
+        }
+
+        .time b {
+            width: 44px;
+            font-size: 18px
+        }
+
+        .ticks {
+            position: relative;
+            height: 14px;
+            margin: 0 54px 0 87px;
+            font-size: 10px;
+            color: var(--mut)
+        }
+
+        .ticks span {
+            position: absolute;
+            transform: translateX(-50%)
+        }
+
+        .mapw svg {
+            z-index: 1;
+            background: transparent
+        }
+
+        .yr {
+            left: 68%;
+            right: auto;
+            top: auto;
+            bottom: 4px;
+            z-index: 0
+        }
+
+        .app.sel .yr {
+            display: none
+        }
+
+        .leg,
+        .mv {
+            z-index: 2
+        }
+
+        @media(max-width:900px) {
+            .right {
+                margin-left: 0
+            }
+
+            .pick .main {
+                min-width: 0
+            }
+
+            .menu {
+                grid-template-columns: minmax(0, 2fr) minmax(0, 3fr)
+            }
+
+            .top h1 {
+                width: 100%
+            }
+        }
+
+        .fx {
+            pointer-events: none
+        }
+
+        .mapw .fx path {
+            transition: none
+        }
+
+        .mapw .fx path.trk {
+            fill: none;
+            stroke: #000
+        }
+
+        .mapw .fx .veh path {
+            fill: #000;
+            stroke: none
+        }
+
+        .app.sel .mv {
+            display: none
+        }
+
+        .crumb {
+            font-size: 15px
+        }
+
+        .story {
+            flex: 1;
+            min-width: 0;
+            overflow-y: auto;
+            background: #fff;
+            color: #000
+        }
+
+        .chs {
+            position: sticky;
+            top: 0;
+            z-index: 3;
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            padding: 6px 16px;
+            height: 52px;
+            background: #fff;
+            border-bottom: 2px solid #000
+        }
+
+        .chs .bt {
+            flex: none
+        }
+
+        .tell {
+            display: grid;
+            grid-template-columns: minmax(260px, 36%) 1fr;
+            align-items: start
+        }
+
+        .step {
+            min-height: calc(var(--h, 600px) * .75);
+            display: flex;
+            align-items: center;
+            padding: 16px
+        }
+
+        .step>div {
+            border: 2px solid #000;
+            background: #fff;
+            padding: 18px;
+            box-shadow: 6px 6px 0 #000;
+            opacity: .4;
+            transition: opacity .3s;
+            width: 100%
+        }
+
+        .step.on>div {
+            opacity: 1
+        }
+
+        .step h3 {
+            font-family: 'Instrument Serif', serif;
+            font-size: 34px;
+            font-weight: 400;
+            line-height: 1.05;
+            margin: 0 0 8px
+        }
+
+        .fig {
+            position: sticky;
+            top: 52px;
+            height: calc(var(--h, 600px) - 52px);
+            display: flex;
+            flex-direction: column;
+            padding: 16px;
+            min-width: 0
+        }
+
+        .art {
+            flex: 1;
+            min-height: 0;
+            width: 100%;
+            font-size: 13px;
+            font-weight: 600
+        }
+
+        .dot {
+            transition: transform .8s, opacity .4s, fill .6s;
+            cursor: pointer
+        }
+
+        .draw {
+            stroke-dasharray: 1;
+            animation: draw 1.6s ease both
+        }
+
+        @keyframes draw {
+            from {
+                stroke-dashoffset: 1
+            }
+
+            to {
+                stroke-dashoffset: 0
+            }
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px
+        }
+
+        .lg {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            max-height: 90px;
+            overflow: auto
+        }
+
+        .lg button {
+            font: inherit;
+            font-size: 12px;
+            font-weight: 600;
+            background: #fff;
+            border: 2px solid #000;
+            padding: 3px 7px;
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            cursor: pointer
+        }
+
+        .lg button[aria-pressed=true] {
+            box-shadow: 3px 3px 0 #000
+        }
+
+        .lg i {
+            width: 10px;
+            height: 10px;
+            border: 1px solid #000
+        }
+
+        .story .panel.ex {
+            position: static;
+            width: auto;
+            height: auto;
+            overflow: visible;
+            border: 0;
+            border-top: 2px solid #000;
+            max-width: none
+        }
+
+        @media(max-width:900px) {
+            .tell {
+                display: flex;
+                flex-direction: column;
+                align-items: stretch
+            }
+
+            .fig {
+                order: -1;
+                height: calc(var(--h, 600px) * .5);
+                background: #fff;
+                z-index: 2;
+                border-bottom: 2px solid #000
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+
+            .dot,
+            .draw,
+            .step>div {
+                transition: none;
+                animation: none
+            }
+        }
+
         /* barra su una sola riga */
-        @media(min-width:1280px){.top{flex-wrap:nowrap}}
-        .top .bt{white-space:nowrap}
-        .top select.bt{width:200px;flex:none}
-        .top .pick .main{min-width:260px}
-        .crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+        @media(min-width:1280px) {
+            .top {
+                flex-wrap: nowrap
+            }
+        }
+
+        .top .bt {
+            white-space: nowrap
+        }
+
+        .top select.bt {
+            width: 200px;
+            flex: none
+        }
+
+        .top .pick .main {
+            min-width: 260px
+        }
+
+        .crumb {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            min-width: 0
+        }
+
         /* pagina nazione a schermate */
-        .panel.np{position:relative;overflow:hidden}
-        .story{position:absolute;inset:0;scroll-snap-type:y mandatory;scroll-padding-top:46px}
-        .chs{height:46px;padding:3px 12px}
-        .chs .bt{height:36px}
-        .scr,.reg{scroll-snap-align:start}
-        .scr{height:var(--h,600px);scroll-snap-stop:always;box-sizing:border-box}
-        .step{min-height:0}
-        .step>div{opacity:1}
-        .fig{top:46px;height:var(--h,600px)}
-        .mid{display:flex;align-items:center;justify-content:center;padding:24px}
-        .card{border:2px solid #000;background:#fff;box-shadow:6px 6px 0 #000;padding:20px}
-        .card.big{width:min(520px,100%)}
-        .card h2,.card h3,.cat h3{font-family:'Instrument Serif',serif;font-weight:400;line-height:1.05;margin:0 0 10px;font-size:34px}
-        .card.big h2{font-size:60px}
-        .card dt{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-top:10px}
-        .card dd{margin:0;font-size:17px;min-height:2.6em}
-        .hint{font-weight:700}
-        .reg{height:calc(var(--h,600px) * 5)}
-        .pin{position:sticky;top:46px;height:var(--h,600px);box-sizing:border-box;padding:20px}
-        .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
-        .reg .two{grid-template-columns:minmax(0,36%) minmax(0,1fr)}
-        .yy{font-family:'Instrument Serif',serif;font-size:64px;line-height:1}
-        .reg .art{height:100%}
-        .cat{display:flex;flex-direction:column;padding:20px}
-        .cat .two{flex:1;min-height:0;grid-template-rows:minmax(0,1fr)}
-        .viz{max-height:100%;overflow:auto}
-        .viz svg{width:100%;height:auto;max-height:calc(var(--h,600px) - 110px)}
-        .list{max-height:100%;overflow:auto}
-        @media(max-width:900px){.two,.reg .two{grid-template-columns:1fr}.reg .art{height:40vh}.fig{height:calc(var(--h,600px) * .5);top:46px}.step{height:calc(var(--h,600px) * .5)}.cat .two{display:block;overflow:auto}}
+        .panel.np {
+            position: relative;
+            overflow: hidden
+        }
+
+        .story {
+            position: absolute;
+            inset: 0;
+            scroll-snap-type: y mandatory;
+            scroll-padding-top: 46px
+        }
+
+        .chs {
+            height: 46px;
+            padding: 3px 12px
+        }
+
+        .chs .bt {
+            height: 36px
+        }
+
+        .scr,
+        .reg {
+            scroll-snap-align: start
+        }
+
+        .scr {
+            height: var(--h, 600px);
+            scroll-snap-stop: always;
+            box-sizing: border-box
+        }
+
+        .step {
+            min-height: 0
+        }
+
+        .step>div {
+            opacity: 1
+        }
+
+        .fig {
+            top: 46px;
+            height: var(--h, 600px)
+        }
+
+        .mid {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px
+        }
+
+        .card {
+            border: 2px solid #000;
+            background: #fff;
+            box-shadow: 6px 6px 0 #000;
+            padding: 20px
+        }
+
+        .card.big {
+            width: min(520px, 100%)
+        }
+
+        .card h2,
+        .card h3,
+        .cat h3 {
+            font-family: 'Instrument Serif', serif;
+            font-weight: 400;
+            line-height: 1.05;
+            margin: 0 0 10px;
+            font-size: 34px
+        }
+
+        .card.big h2 {
+            font-size: 60px
+        }
+
+        .card dt {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .1em;
+            margin-top: 10px
+        }
+
+        .card dd {
+            margin: 0;
+            font-size: 17px;
+            min-height: 2.6em
+        }
+
+        .hint {
+            font-weight: 700
+        }
+
+        .reg {
+            height: calc(var(--h, 600px) * 5)
+        }
+
+        .pin {
+            position: sticky;
+            top: 46px;
+            height: var(--h, 600px);
+            box-sizing: border-box;
+            padding: 20px
+        }
+
+        .two {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            gap: 20px;
+            align-items: center
+        }
+
+        .reg .two {
+            grid-template-columns: minmax(0, 36%) minmax(0, 1fr)
+        }
+
+        .yy {
+            font-family: 'Instrument Serif', serif;
+            font-size: 64px;
+            line-height: 1
+        }
+
+        .reg .art {
+            height: 100%
+        }
+
+        .cat {
+            display: flex;
+            flex-direction: column;
+            padding: 20px
+        }
+
+        .cat .two {
+            flex: 1;
+            min-height: 0;
+            grid-template-rows: minmax(0, 1fr)
+        }
+
+        .viz {
+            max-height: 100%;
+            overflow: auto
+        }
+
+        .viz svg {
+            width: 100%;
+            height: auto;
+            max-height: calc(var(--h, 600px) - 110px)
+        }
+
+        .list {
+            max-height: 100%;
+            overflow: auto
+        }
+
+        @media(max-width:900px) {
+
+            .two,
+            .reg .two {
+                grid-template-columns: 1fr
+            }
+
+            .reg .art {
+                height: 40vh
+            }
+
+            .fig {
+                height: calc(var(--h, 600px) * .5);
+                top: 46px
+            }
+
+            .step {
+                height: calc(var(--h, 600px) * .5)
+            }
+
+            .cat .two {
+                display: block;
+                overflow: auto
+            }
+        }
+
         /* grafici a tutto schermo */
-        .scr,.pin.col{display:flex;flex-direction:column;gap:8px;padding:14px 16px;box-sizing:border-box;overflow:hidden}
-        .mid{flex-direction:row}
-        .pin,.pin.col{height:var(--h,600px)}
-        .pin{display:flex;flex-direction:column;gap:8px}
-        .grp{position:relative}
-        .snap{position:absolute;left:0;width:1px;height:var(--h,600px);scroll-snap-align:start;scroll-snap-stop:always;pointer-events:none}
-        .hd{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-        .hd h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:30px;margin:0 8px 0 0}
-        .hd p{flex-basis:100%;margin:0}
-        .hd .bt{height:32px;font-size:12px}
-        .hd select.bt{max-width:190px}
-        .art,.reg .art{flex:1 1 0;min-height:0;width:100%;height:auto}
-        .reg .card{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding:12px 16px}
-        .reg .card h3,.reg .card p,.reg .card dl,.reg .card dd{margin:0;min-height:0}
-        .reg .yy{font-size:48px;min-width:110px}
-        .key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;font-weight:600}
-        .key i{display:inline-block;width:10px;height:10px;border:1px solid #000;margin-right:5px}
-        .lg{flex:none;max-height:none;gap:4px}
-        .lg button{font-size:11px;padding:2px 5px}
-        .bars{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-around}
-        .hb{display:grid;grid-template-columns:minmax(120px,30%) 1fr 56px;gap:10px;align-items:center;flex:1;min-height:0;max-height:70px;font-size:13px;font-weight:600}
-        .hb>div{position:relative;height:60%;max-height:34px;border:2px solid #000}
-        .hb i{display:block;height:100%}
-        .hb em{position:absolute;top:-4px;bottom:-4px;width:3px;background:#000}
-        #intro{position:fixed;inset:0;z-index:100;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:opacity .9s ease}
-        #intro.out{opacity:0;pointer-events:none}
-        #intro.out h2{animation:viaSx .9s ease-in forwards}
-        #intro.out p{animation:viaDx .9s ease-in forwards}
-        @keyframes viaSx{to{opacity:0;transform:translateX(-35vw)}}
-        @keyframes viaDx{to{opacity:0;transform:translateX(35vw)}}
-        #intro svg{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
-        #intro path{fill:none;stroke:#FCD34D;stroke-width:.7;stroke-dasharray:1;stroke-dashoffset:1;animation:traccia 2.6s ease forwards}
-        #intro .it{position:relative;padding:24px;text-shadow:0 0 12px #000,0 0 24px #000}
-        #intro h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,8vw,112px);line-height:1;margin:0;animation:sali .9s .4s both}
-        #intro .it i{display:block;height:4px;width:min(420px,70%);margin:18px auto;background:#FCD34D;animation:linea .9s 1.1s both}
-        #intro p{font-size:clamp(16px,2.2vw,26px);margin:0;animation:sali .9s 1.6s both}
-        #intro button{position:absolute;bottom:28px;right:28px;font:inherit;font-weight:700;background:#000;color:#fff;border:2px solid #fff;padding:8px 18px;cursor:pointer}
-        @keyframes traccia{to{stroke-dashoffset:0}}
-        @keyframes sali{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-        @keyframes linea{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-        @media(prefers-reduced-motion:reduce){#intro *{animation:none!important;stroke-dashoffset:0!important}#intro{transition:none}}
-        #tour{position:fixed;inset:0;z-index:90}
-        #tour .foro{position:fixed;box-shadow:0 0 0 200vmax rgba(0,0,0,.65);border:3px solid #FCD34D;transition:all .35s;pointer-events:none}
-        #tour .scheda{position:fixed;width:min(360px,calc(100vw - 32px));box-sizing:border-box;background:#fff;color:#000;border:2px solid #000;box-shadow:6px 6px 0 #FCD34D;padding:16px;font-size:14px}
-        #tour h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:28px;margin:4px 0}
-        #tour p{margin:0 0 14px;line-height:1.4}
-        #tour .scheda div{display:flex;gap:8px}
-        #tour button{font:inherit;font-weight:700;font-size:13px;border:2px solid #000;background:#fff;color:#000;padding:6px 12px;cursor:pointer}
-        #tour button[data-a=salta]{margin-right:auto}
-        #tour button[data-a=avanti]{background:#000;color:#fff}
-        #tour button:disabled{opacity:.3;cursor:default}
-        @media(prefers-reduced-motion:reduce){#tour .foro{transition:none}}
+        .scr,
+        .pin.col {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 14px 16px;
+            box-sizing: border-box;
+            overflow: hidden
+        }
+
+        .mid {
+            flex-direction: row
+        }
+
+        .pin,
+        .pin.col {
+            height: var(--h, 600px)
+        }
+
+        .pin {
+            display: flex;
+            flex-direction: column;
+            gap: 8px
+        }
+
+        .grp {
+            position: relative
+        }
+
+        .snap {
+            position: absolute;
+            left: 0;
+            width: 1px;
+            height: var(--h, 600px);
+            scroll-snap-align: start;
+            scroll-snap-stop: always;
+            pointer-events: none
+        }
+
+        .hd {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px
+        }
+
+        .hd h3 {
+            font-family: 'Instrument Serif', serif;
+            font-weight: 400;
+            font-size: 30px;
+            margin: 0 8px 0 0
+        }
+
+        .hd p {
+            flex-basis: 100%;
+            margin: 0
+        }
+
+        .hd .bt {
+            height: 32px;
+            font-size: 12px
+        }
+
+        .hd select.bt {
+            max-width: 190px
+        }
+
+        .art,
+        .reg .art {
+            flex: 1 1 0;
+            min-height: 0;
+            width: 100%;
+            height: auto
+        }
+
+        .reg .card {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 24px;
+            align-items: center;
+            padding: 12px 16px
+        }
+
+        .reg .card h3,
+        .reg .card p,
+        .reg .card dl,
+        .reg .card dd {
+            margin: 0;
+            min-height: 0
+        }
+
+        .reg .yy {
+            font-size: 48px;
+            min-width: 110px
+        }
+
+        .key {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 16px;
+            font-size: 12px;
+            font-weight: 600
+        }
+
+        .key i {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border: 1px solid #000;
+            margin-right: 5px
+        }
+
+        .lg {
+            flex: none;
+            max-height: none;
+            gap: 4px
+        }
+
+        .lg button {
+            font-size: 11px;
+            padding: 2px 5px
+        }
+
+        .bars {
+            flex: 1;
+            min-height: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around
+        }
+
+        .hb {
+            display: grid;
+            grid-template-columns: minmax(120px, 30%) 1fr 56px;
+            gap: 10px;
+            align-items: center;
+            flex: 1;
+            min-height: 0;
+            max-height: 70px;
+            font-size: 13px;
+            font-weight: 600
+        }
+
+        .hb>div {
+            position: relative;
+            height: 60%;
+            max-height: 34px;
+            border: 2px solid #000
+        }
+
+        .hb i {
+            display: block;
+            height: 100%
+        }
+
+        .hb em {
+            position: absolute;
+            top: -4px;
+            bottom: -4px;
+            width: 3px;
+            background: #000
+        }
+
+        #intro {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: #000;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            cursor: pointer;
+            transition: opacity .9s ease
+        }
+
+        #intro.out {
+            opacity: 0;
+            pointer-events: none
+        }
+
+        #intro.out h2 {
+            animation: viaSx .9s ease-in forwards
+        }
+
+        #intro.out p {
+            animation: viaDx .9s ease-in forwards
+        }
+
+        @keyframes viaSx {
+            to {
+                opacity: 0;
+                transform: translateX(-35vw)
+            }
+        }
+
+        @keyframes viaDx {
+            to {
+                opacity: 0;
+                transform: translateX(35vw)
+            }
+        }
+
+        #intro svg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: .55
+        }
+
+        #intro path {
+            fill: none;
+            stroke: #FCD34D;
+            stroke-width: .7;
+            stroke-dasharray: 1;
+            stroke-dashoffset: 1;
+            animation: traccia 2.6s ease forwards
+        }
+
+        #intro .it {
+            position: relative;
+            padding: 24px;
+            text-shadow: 0 0 12px #000, 0 0 24px #000
+        }
+
+        #intro h2 {
+            font-family: 'Instrument Serif', serif;
+            font-weight: 400;
+            font-size: clamp(44px, 8vw, 112px);
+            line-height: 1;
+            margin: 0;
+            animation: sali .9s .4s both
+        }
+
+        #intro .it i {
+            display: block;
+            height: 4px;
+            width: min(420px, 70%);
+            margin: 18px auto;
+            background: #FCD34D;
+            animation: linea .9s 1.1s both
+        }
+
+        #intro p {
+            font-size: clamp(16px, 2.2vw, 26px);
+            margin: 0;
+            animation: sali .9s 1.6s both
+        }
+
+        #intro button {
+            position: absolute;
+            bottom: 28px;
+            right: 28px;
+            font: inherit;
+            font-weight: 700;
+            background: #000;
+            color: #fff;
+            border: 2px solid #fff;
+            padding: 8px 18px;
+            cursor: pointer
+        }
+
+        @keyframes traccia {
+            to {
+                stroke-dashoffset: 0
+            }
+        }
+
+        @keyframes sali {
+            from {
+                opacity: 0;
+                transform: translateY(28px)
+            }
+
+            to {
+                opacity: 1;
+                transform: none
+            }
+        }
+
+        @keyframes linea {
+            from {
+                transform: scaleX(0)
+            }
+
+            to {
+                transform: scaleX(1)
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            #intro * {
+                animation: none !important;
+                stroke-dashoffset: 0 !important
+            }
+
+            #intro {
+                transition: none
+            }
+        }
+
+        #tour {
+            position: fixed;
+            inset: 0;
+            z-index: 90
+        }
+
+        #tour .foro {
+            position: fixed;
+            box-shadow: 0 0 0 200vmax rgba(0, 0, 0, .65);
+            border: 3px solid #FCD34D;
+            transition: all .35s;
+            pointer-events: none
+        }
+
+        #tour .scheda {
+            position: fixed;
+            width: min(360px, calc(100vw - 32px));
+            box-sizing: border-box;
+            background: #fff;
+            color: #000;
+            border: 2px solid #000;
+            box-shadow: 6px 6px 0 #FCD34D;
+            padding: 16px;
+            font-size: 14px
+        }
+
+        #tour h3 {
+            font-family: 'Instrument Serif', serif;
+            font-weight: 400;
+            font-size: 28px;
+            margin: 4px 0
+        }
+
+        #tour p {
+            margin: 0 0 14px;
+            line-height: 1.4
+        }
+
+        #tour .scheda div {
+            display: flex;
+            gap: 8px
+        }
+
+        #tour button {
+            font: inherit;
+            font-weight: 700;
+            font-size: 13px;
+            border: 2px solid #000;
+            background: #fff;
+            color: #000;
+            padding: 6px 12px;
+            cursor: pointer
+        }
+
+        #tour button[data-a=salta] {
+            margin-right: auto
+        }
+
+        #tour button[data-a=avanti] {
+            background: #000;
+            color: #fff
+        }
+
+        #tour button:disabled {
+            opacity: .3;
+            cursor: default
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            #tour .foro {
+                transition: none
+            }
+        }
     </style>
 </head>
 
@@ -1219,7 +2074,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
     <script>
         const { useState, useRef, useEffect } = React; /* Lingua: i testi italiani fanno da chiave per l'inglese */
-        const EN = {"Il mondo al voto": "The world votes", "Informazioni": "Information", "Area": "Area", "Mondo": "World", "Europa orientale e Asia centrale": "Eastern Europe and Central Asia", "America Latina e Caraibi": "Latin America and the Caribbean", "Medio Oriente e Nord Africa": "Middle East and North Africa", "Africa subsahariana": "Sub-Saharan Africa", "Europa occidentale e Nord America": "Western Europe and North America", "Asia e Pacifico": "Asia and the Pacific", "Indicatore precedente": "Previous indicator", "Indicatore successivo": "Next indicator", "Rotte": "Routes", "Il mondo in cifre": "The world in numbers", "Confronto tra paesi": "Compare countries", "← Mappa": "← Map", "Mappa del mondo": "World map", "grigio = n/d": "grey = n/a", "Elezioni, partiti e idee di maggioranza nel mondo, dai dati V-Dem e V-Party.": "Elections, parties and majority ideas around the world, from V-Dem and V-Party data.", "Fonti:": "Sources:", "e": "and", ", Varieties of Democracy (V-Dem) Project. Dati selezionati e riorganizzati per questo sito, condivisi con licenza": ", Varieties of Democracy (V-Dem) Project. Data selected and reorganised for this website, shared under", "Rivedi la guida": "Replay the tour", "Colonna non trovata nei file caricati": "Column not found in the loaded files", "Cosa significa ·": "What it means ·", "Le variabili": "The variables", "Play": "Play", "Avanti veloce (2×)": "Fast forward (2×)", "Anno": "Year", "Regime": "Regime", "Elezioni": "Elections", "Libertà e diritti": "Freedoms and rights", "Responsabilità": "Accountability", "Stato di diritto": "Rule of law", "Posizioni dei partiti": "Party positions", "Populismo e pluralismo": "Populism and pluralism", "Organizzazione dei partiti": "Party organisation", "Regimi del mondo": "Regimes of the world", "0 autocrazia chiusa, 1 elettorale, 2 democrazia elettorale, 3 liberale": "0 closed autocracy, 1 electoral, 2 electoral democracy, 3 liberal", "Democrazia elettorale": "Electoral democracy", "Elezioni libere, associazione, libertà di espressione": "Free elections, association, freedom of expression", "Democrazia liberale": "Liberal democracy", "Diritti individuali e vincoli all'esecutivo": "Individual rights and limits on the executive", "Democrazia partecipativa": "Participatory democracy", "Partecipazione civica dal basso": "Grassroots civic participation", "Democrazia deliberativa": "Deliberative democracy", "Qualità del dibattito pubblico": "Quality of public debate", "Democrazia egualitaria": "Egalitarian democracy", "Eguaglianza di diritti e risorse": "Equality of rights and resources", "Affluenza": "Turnout", "Percentuale di votanti": "Share of people who voted", "Elezioni libere e corrette": "Free and fair elections", "Clean elections index": "Clean elections index", "Suffragio": "Suffrage", "Quota di popolazione con diritto di voto": "Share of the population with the right to vote", "Cariche elettive": "Elected offices", "Quota di cariche pubbliche scelte con elezioni": "Share of public offices filled by election", "Libertà di espressione": "Freedom of expression", "Espressione e fonti alternative di informazione": "Expression and alternative sources of information", "Libertà di associazione": "Freedom of association", "Partiti, società civile, sindacati": "Parties, civil society, trade unions", "Libertà civili": "Civil liberties", "Indice complessivo delle libertà civili": "Overall civil liberties index", "Partecipazione della società civile": "Civil society participation", "Vitalità delle organizzazioni civiche": "Vitality of civic organisations", "Empowerment politico delle donne": "Women’s political empowerment", "Parità di genere in politica": "Gender equality in politics", "Accountability": "Accountability", "Indice complessivo di responsabilità": "Overall accountability index", "Accountability verticale": "Vertical accountability", "Elettori verso i governanti": "Voters over those in power", "Accountability orizzontale": "Horizontal accountability", "Controlli tra istituzioni": "Checks between institutions", "Accountability diagonale": "Diagonal accountability", "Società civile e media": "Civil society and media", "Uguaglianza davanti alla legge": "Equality before the law", "Stato di diritto e libertà individuale": "Rule of law and individual liberty", "Vincoli giudiziari": "Judicial constraints", "Indipendenza dei giudici dall'esecutivo": "Independence of judges from the executive", "Vincoli legislativi": "Legislative constraints", "Controllo del parlamento sull'esecutivo": "Parliament’s control over the executive", "Corruzione politica": "Political corruption", "Più alto = più corruzione": "Higher = more corruption", "Corruzione dell'esecutivo": "Executive corruption", "Governo neopatrimoniale": "Neopatrimonial rule", "Clientelismo e personalismo al vertice": "Clientelism and personal rule at the top", "Economia: sinistra–destra": "Economy: left–right", "Basso = sinistra, alto = destra": "Low = left, high = right", "Welfare universalistico": "Universal welfare", "Mirato contro universalistico": "Targeted versus universal", "Immigrazione": "Immigration", "Più alto = più favorevole": "Higher = more supportive", "Uguaglianza LGBT": "LGBT equality", "Anti-nazionalismo culturale": "Opposition to cultural nationalism", "Più alto = si oppone alla superiorità di un gruppo": "Higher = opposes the superiority of one group", "Populismo": "Populism", "Indice di populismo dei partiti": "Party populism index", "Anti-pluralismo": "Anti-pluralism", "Meno impegno verso le norme democratiche": "Weaker commitment to democratic norms", "Retorica anti-élite": "Anti-elite rhetoric", "Importanza della retorica anti-élite": "Weight of anti-elite rhetoric", "Toni verso gli avversari": "Tone towards opponents", "Più alto = meno attacchi personali": "Higher = fewer personal attacks", "Rifiuto della violenza": "Rejection of violence", "Più alto = la rifiuta": "Higher = rejects it", "Clientelismo": "Clientelism", "Beni mirati in cambio di voti": "Targeted goods in exchange for votes", "Legami con la società": "Ties to society", "Organizzazioni sociali collegate": "Affiliated social organisations", "Partito personale": "Personalist party", "Veicolo della volontà di un leader": "Vehicle for a leader’s will", "Coesione interna": "Internal cohesion", "Più alto = meno disaccordo visibile": "Higher = less visible disagreement", "Sinistra economica": "Economic left", "Destra economica": "Economic right", "Welfare mirato": "Targeted welfare", "Contrario all'immigrazione": "Against immigration", "Favorevole all'immigrazione": "In favour of immigration", "Contrario ai diritti LGBT": "Against LGBT rights", "Favorevole ai diritti LGBT": "In favour of LGBT rights", "Promuove la superiorità culturale": "Promotes cultural superiority", "Si oppone alla superiorità culturale": "Opposes cultural superiority", "Poco populista": "Not very populist", "Molto populista": "Very populist", "Pluralista": "Pluralist", "Anti-pluralista": "Anti-pluralist", "Retorica anti-élite assente": "No anti-elite rhetoric", "Retorica anti-élite centrale": "Central anti-elite rhetoric", "Attacca gli avversari": "Attacks opponents", "Rispetta gli avversari": "Respects opponents", "Tollera la violenza": "Tolerates violence", "Rifiuta la violenza": "Rejects violence", "Poco clientelare": "Little clientelism", "Molto clientelare": "Highly clientelist", "Pochi legami sociali": "Few social ties", "Molti legami sociali": "Many social ties", "Partito collettivo": "Collective party", "Molto disaccordo interno": "Much internal disagreement", "Molto coeso": "Very cohesive", "Meno": "Less", "Più": "More", "Autocrazia chiusa": "Closed autocracy", "Autocrazia elettorale": "Electoral autocracy", "Economia": "Economy", "Welfare": "Welfare", "Diritti LGBT": "LGBT rights", "Identità culturale": "Cultural identity", "Ritratto": "Profile", "Regimi": "Regimes", "Voto": "Vote", "Partiti": "Parties", "Temi": "Issues", "Regole": "Rules", "Posizioni": "Positions", "Nel tempo": "Over time", "Correlazioni": "Correlations", "Indicatori": "Indicators", "Regime non disponibile": "Regime not available", "Capo di Stato": "Head of state", "Capo di governo": "Head of government", "Scorri ↓": "Scroll ↓", "Chi ha vinto": "Who won", "Dove si collocano": "Where they stand", "La linea verticale segna lo zero: a sinistra o a destra in economia. Tocca un partito per seguirlo.": "The vertical line marks zero: left or right on the economy. Tap a party to follow it.", "Cosa li divide di più": "What divides them most", "I temi sono in ordine di distanza fra i partiti. Scegline uno.": "Issues are ordered by the distance between parties. Pick one.", "Le regole democratiche": "The democratic rules", "Più il punto è a destra, minore è l’impegno del partito verso le norme democratiche.": "The further right a dot is, the weaker the party’s commitment to democratic norms.", "Nessuna elezione": "No election", "Non ci sono dati sui partiti per questo momento. Sposta la linea del tempo.": "There is no party data for this point in time. Move the timeline.", "Altri": "Others", "Dato non disponibile": "Data not available", "Governo, elettorato e partiti": "Government, electorate and parties", "Al governo": "In government", "Non al governo": "Not in government", "◆ Posizione del governo (media per seggi)": "◆ Government position (seat-weighted mean)", "┃ Elettorato (media per voti)": "┃ Electorate (vote-weighted mean)", "Posizioni di governo, elettorato e partiti": "Positions of government, electorate and parties", "% seggi)": "% of seats)", "Anti-pluralismo e democrazia liberale": "Anti-pluralism and liberal democracy", "Anti-pluralismo e democrazia liberale nel tempo": "Anti-pluralism and liberal democracy over time", "Indice di democrazia liberale": "Liberal democracy index", "Anti-pluralismo del governo": "Government anti-pluralism", "Anti-pluralismo medio dei partiti (per voti)": "Average party anti-pluralism (by votes)", "Nessun dato per questa coppia": "No data for this pair", "Un pallino per partito e per elezione, grande quanto i seggi. Blu: al governo.": "One dot per party and election, sized by seats. Blue: in government.", "Un pallino per anno.": "One dot per year.", "Correlazione r =": "Correlation r =", "). Non indica una causa.": "). It does not show a cause.", "Barre in scala 0–1 sull’intervallo di ogni indicatore. Il segno nero è la media mondiale.": "Bars are scaled 0–1 over each indicator’s range. The black mark is the world average.", "Pieno: paese · tratteggio: media mondiale dei paesi": "Solid: country · dashed: world average", "Dati non disponibili": "Data not available", "Quota per fascia nel tempo": "Share by band over time", "100% = tutti i paesi, tutte le persone o tutto il territorio dell'area": "100% = all countries, people or land in the area", "Valore medio nel tempo": "Average value over time", "Nel": "In", ": persone − paesi": ": people − countries", "· territorio − paesi": "· land − countries", "Dati insufficienti per questa area.": "Not enough data for this area.", "· mediana": "· median", "Questa scala ha valori negativi: il Gini non è definito.": "This scale has negative values: the Gini is undefined.", "Gini nel tempo": "Gini over time", "Indice di Gini ·": "Gini index ·", "0 = stesso valore ovunque, 1 = massima disuguaglianza": "0 = same value everywhere, 1 = maximum inequality", "Curva della distribuzione ·": "Distribution curve ·", "Dal valore più basso al più alto: quota cumulata di paesi, persone o territorio": "From lowest to highest: cumulative share of countries, people or land", "1 quadrato = 1%": "1 square = 1%", "Area:": "Area:", "· anno": "· year", "paesi con dato": "countries with data", "Paesi": "Countries", "Persone": "People", "Territorio": "Land", "ogni paese = 1": "each country = 1", "ogni 1000 abitanti = 1": "every 1,000 people = 1", "stessa logica sulla superficie": "same logic for land area", "Torte": "Pies", "Disuguaglianza": "Inequality", "Waffle": "Waffle", "Chiudi ▸": "Close ▸", "Perché è cambiato l'indice?": "Why did the index change?", "Perché è cambiato l'indice? Scomposizione tra due anni": "Why did the index change? Breakdown between two years", "Indice": "Index", "Da": "From", ": da": ": from", "a": "to", ". Il contributo di ogni componente è Δcomponente × peso da regressione lineare sull'intero dataset (R²": ". Each component’s contribution is its change × a weight from a linear regression on the whole dataset (R²", "osservazioni). Il residuo raccoglie interazioni e non linearità.": "observations). The residual captures interactions and non-linearity.", "Servono le colonne degli indici componenti (es. v2xel_frefair, v2x_frassoc_thick…) nel file caricato.": "The loaded file needs the component index columns.", "Dati insufficienti per stimare la scomposizione.": "Not enough data to estimate the breakdown.", "Indice non disponibile in uno dei due anni.": "Index not available in one of the two years.", "Residuo e interazioni": "Residual and interactions", "Rimuovi": "Remove", "+ Aggiungi paese…": "+ Add country…", "Classifica": "Ranking", "Strisce": "Stripes", "Prima e dopo": "Before and after", "Dispersione": "Scatter", "Parallele": "Parallel", "Simili": "Similar", "Nessun dato per questo anno e area.": "No data for this year and area.", "· posizione": "· rank", "di": "of", "Passa su un punto · clic per aggiungere al confronto": "Hover a dot · click to add to the comparison", "Asse x: valore dell'indicatore · asse y: posizione (1 = valore più alto)": "x axis: indicator value · y axis: rank (1 = highest)", "Valore attuale": "Current value", "Variazione 10 anni": "10-year change", "Variazione": "Change", "Una riga per paese, una colonna per anno · clic per aggiungere al confronto": "One row per country, one column per year · click to add to the comparison", "Nessun dato per questa area.": "No data for this area.", "paesi confrontabili · variazione media: paesi": "comparable countries · average change: countries", "· persone": "· people", "Variazione sulla mappa: attiva": "Change on the map: on", "Mostra la variazione sulla mappa": "Show change on the map", "Cerchio vuoto = anno A · pieno = anno B · blu sale, rosso scende. Mostrati i 10 maggiori aumenti e le 10 maggiori diminuzioni, più i paesi scelti.": "Empty circle = year A · filled = year B · blue rises, red falls. Shows the 10 largest increases and decreases, plus chosen countries.", "Anno A": "Year A", "Anno B": "Year B", "Nessun paese con dato in entrambi gli anni.": "No country has data in both years.", "Servono almeno due indicatori disponibili.": "At least two indicators are needed.", "Asse y:": "Y axis:", "Dimensione = popolazione · linee = ultimi 25 anni dei paesi scelti": "Size = population · lines = last 25 years of chosen countries", "Servono almeno tre indicatori disponibili.": "At least three indicators are needed.", "Ogni linea è un paese nel": "Each line is a country in", "; gli assi sono scalati 0–1 sull'intervallo di ciascun indicatore. In \"Corruzione\" più alto = peggio.": "; axes are scaled 0–1 over each indicator’s range. For “Corruption”, higher = worse.", "Scegli un paese di riferimento: clic su un punto della classifica o menu in alto. Il primo scelto è il riferimento.": "Choose a reference country: click a dot in the ranking or use the menu above. The first one chosen is the reference.", "(si regolano in \"Prima e dopo\")": "(set them in “Before and after”)", "Paesi più simili a": "Countries most similar to", ", su": ", on", "indicatori disponibili, e dove sono nel": "available indicators, and where they are in", ". Confronto su tutto il mondo.": ". Compared across the whole world.", "Paese": "Country", "Somiglianza": "Similarity", "Nessuna elezione multipartitica per scegliere esecutivo o parlamento.": "No multiparty elections for the executive or parliament.", "Elezioni multipartitiche, ma senza libertà e correttezza sufficienti.": "Multiparty elections, but not free and fair enough.", "Elezioni libere e corrette, con libertà di associazione e di espressione.": "Free and fair elections, with freedom of association and expression.", "In più: stato di diritto, giudici indipendenti e vincoli all'esecutivo.": "Plus: rule of law, independent judges and limits on the executive.", "Linea del tempo": "Timeline", "Elettorato": "Electorate", "Posizione media dei partiti, pesata per i voti ricevuti a ogni elezione.": "Average party position, weighted by votes at each election.", "Governo": "Government", "Posizione media dei partiti che governano subito dopo l'elezione, pesata per i seggi.": "Average position of the parties governing right after the election, weighted by seats.", "Cerchi": "Circles", "Un cerchio per partito e per elezione; la dimensione indica la quota di voti.": "One circle per party and election; size shows vote share.", "Cerchi vuoti": "Empty circles", "Le elezioni; la dimensione indica l'affluenza.": "Elections; size shows turnout.", "Nastro grigio": "Grey ribbon", "Incertezza del modello di misura V-Dem (_codelow e _codehigh), dove disponibile.": "Uncertainty of the V-Dem measurement model, where available.", "Fascia ·": "Band ·", "Chi rappresenta lo Stato (presidente o monarca): fascia superiore sotto il grafico.": "Who represents the state (president or monarch): upper band below the chart.", "Chi guida l'esecutivo (primo ministro o presidente): fascia inferiore.": "Who leads the executive (prime minister or president): lower band.", "Scomposizione": "Breakdown", "Ultima elezione": "Latest election", "Partiti della camera bassa, ordinati per quota di voti (V-Party).": "Lower-house parties, ordered by vote share (V-Party).", "Quota di voti": "Vote share", "Percentuale di voti ottenuta dal partito.": "Share of votes won by the party.", "Quota di seggi": "Seat share", "Percentuale di seggi ottenuta dal partito.": "Share of seats won by the party.", "Partiti ed elezioni": "Parties and elections", "Posizione dei partiti": "Party positions", "Valore V-Party di ogni partito sull'indicatore scelto (scala del modello, circa da −5 a +5).": "Each party’s V-Party value on the chosen indicator (model scale, about −5 to +5).", "Media delle posizioni dei partiti pesata per i voti.": "Vote-weighted average of party positions.", "Governo e opposizione": "Government and opposition", "Governo: partiti al governo subito dopo l'elezione. Opposizione: partiti all'opposizione o con sostegno esterno.": "Government: parties in government right after the election. Opposition: parties in opposition or giving outside support.", "Cerco i CSV nella stessa cartella…": "Looking for the CSVs in the same folder…", "Errore nella lettura dei file:": "Error reading the files:", "Seleziona o trascina qui i file CSV.": "Select or drop the CSV files here.", "Carica i tuoi CSV: i dati restano nel browser e non vengono inviati da nessuna parte.": "Load your CSVs: the data stays in your browser and is not sent anywhere.", "Scegli i file": "Choose files", "Per saltare questo passaggio, metti i quattro file nella stessa cartella dell'HTML e servila con": "To skip this step, put the four files in the same folder as the HTML and serve it with", "è il partito più votato": "won the most votes", "Ogni punto vale l’1% dei seggi.": "Each dot is 1% of seats.", "La democrazia nel mondo": "Democracy in the world", "dai dati alla conoscenza": "from data to knowledge", "Entra": "Enter", "Benvenuto": "Welcome", "Questa pagina racconta elezioni, partiti e democrazia nel mondo con i dati V-Dem e V-Party. Bastano pochi passi per orientarti.": "This page tells the story of elections, parties and democracy around the world with V-Dem and V-Party data. A few steps will get you oriented.", "Scegli l’area": "Choose an area", "Guarda il mondo intero oppure avvicinati a una regione.": "See the whole world or zoom into a region.", "Scegli l’indicatore": "Choose an indicator", "Apri il menu per cambiare la variabile che colora la mappa, o scorri con le frecce.": "Open the menu to change what colours the map, or step through with the arrows.", "Esplora la mappa": "Explore the map", "Passa su un paese per leggerne il valore. Con un clic entri nella sua pagina: scorrendo trovi regimi, partiti, grafici e glossario.": "Hover a country to read its value. Click to open its page: scroll to find regimes, parties, charts and a glossary.", "Leggi la legenda": "Read the legend", "Il colore più scuro indica valori più alti. In grigio i paesi senza dati.": "Darker colours mean higher values. Countries without data are grey.", "Viaggia nel tempo": "Travel through time", "Trascina il cursore per cambiare anno, o premi play.": "Drag the slider to change year, or press play.", "Vai oltre": "Go further", "“Il mondo in cifre” riassume i dati, “Confronto tra paesi” li affianca, “Rotte” accende o spegne le animazioni.": "“The world in numbers” summarises the data, “Compare countries” sets them side by side, “Routes” turns the animations on or off.", "Salta": "Skip", "Indietro": "Back", "Avanti": "Next", "Fine": "Done"};
+        const EN = { "Il mondo al voto": "The world votes", "Informazioni": "Information", "Area": "Area", "Mondo": "World", "Europa orientale e Asia centrale": "Eastern Europe and Central Asia", "America Latina e Caraibi": "Latin America and the Caribbean", "Medio Oriente e Nord Africa": "Middle East and North Africa", "Africa subsahariana": "Sub-Saharan Africa", "Europa occidentale e Nord America": "Western Europe and North America", "Asia e Pacifico": "Asia and the Pacific", "Indicatore precedente": "Previous indicator", "Indicatore successivo": "Next indicator", "Rotte": "Routes", "Il mondo in cifre": "The world in numbers", "Confronto tra paesi": "Compare countries", "← Mappa": "← Map", "Mappa del mondo": "World map", "grigio = n/d": "grey = n/a", "Elezioni, partiti e idee di maggioranza nel mondo, dai dati V-Dem e V-Party.": "Elections, parties and majority ideas around the world, from V-Dem and V-Party data.", "Fonti:": "Sources:", "e": "and", ", Varieties of Democracy (V-Dem) Project. Dati selezionati e riorganizzati per questo sito, condivisi con licenza": ", Varieties of Democracy (V-Dem) Project. Data selected and reorganised for this website, shared under", "Rivedi la guida": "Replay the tour", "Colonna non trovata nei file caricati": "Column not found in the loaded files", "Cosa significa ·": "What it means ·", "Le variabili": "The variables", "Play": "Play", "Avanti veloce (2×)": "Fast forward (2×)", "Anno": "Year", "Regime": "Regime", "Elezioni": "Elections", "Libertà e diritti": "Freedoms and rights", "Responsabilità": "Accountability", "Stato di diritto": "Rule of law", "Posizioni dei partiti": "Party positions", "Populismo e pluralismo": "Populism and pluralism", "Organizzazione dei partiti": "Party organisation", "Regimi del mondo": "Regimes of the world", "0 autocrazia chiusa, 1 elettorale, 2 democrazia elettorale, 3 liberale": "0 closed autocracy, 1 electoral, 2 electoral democracy, 3 liberal", "Democrazia elettorale": "Electoral democracy", "Elezioni libere, associazione, libertà di espressione": "Free elections, association, freedom of expression", "Democrazia liberale": "Liberal democracy", "Diritti individuali e vincoli all'esecutivo": "Individual rights and limits on the executive", "Democrazia partecipativa": "Participatory democracy", "Partecipazione civica dal basso": "Grassroots civic participation", "Democrazia deliberativa": "Deliberative democracy", "Qualità del dibattito pubblico": "Quality of public debate", "Democrazia egualitaria": "Egalitarian democracy", "Eguaglianza di diritti e risorse": "Equality of rights and resources", "Affluenza": "Turnout", "Percentuale di votanti": "Share of people who voted", "Elezioni libere e corrette": "Free and fair elections", "Clean elections index": "Clean elections index", "Suffragio": "Suffrage", "Quota di popolazione con diritto di voto": "Share of the population with the right to vote", "Cariche elettive": "Elected offices", "Quota di cariche pubbliche scelte con elezioni": "Share of public offices filled by election", "Libertà di espressione": "Freedom of expression", "Espressione e fonti alternative di informazione": "Expression and alternative sources of information", "Libertà di associazione": "Freedom of association", "Partiti, società civile, sindacati": "Parties, civil society, trade unions", "Libertà civili": "Civil liberties", "Indice complessivo delle libertà civili": "Overall civil liberties index", "Partecipazione della società civile": "Civil society participation", "Vitalità delle organizzazioni civiche": "Vitality of civic organisations", "Empowerment politico delle donne": "Women’s political empowerment", "Parità di genere in politica": "Gender equality in politics", "Accountability": "Accountability", "Indice complessivo di responsabilità": "Overall accountability index", "Accountability verticale": "Vertical accountability", "Elettori verso i governanti": "Voters over those in power", "Accountability orizzontale": "Horizontal accountability", "Controlli tra istituzioni": "Checks between institutions", "Accountability diagonale": "Diagonal accountability", "Società civile e media": "Civil society and media", "Uguaglianza davanti alla legge": "Equality before the law", "Stato di diritto e libertà individuale": "Rule of law and individual liberty", "Vincoli giudiziari": "Judicial constraints", "Indipendenza dei giudici dall'esecutivo": "Independence of judges from the executive", "Vincoli legislativi": "Legislative constraints", "Controllo del parlamento sull'esecutivo": "Parliament’s control over the executive", "Corruzione politica": "Political corruption", "Più alto = più corruzione": "Higher = more corruption", "Corruzione dell'esecutivo": "Executive corruption", "Governo neopatrimoniale": "Neopatrimonial rule", "Clientelismo e personalismo al vertice": "Clientelism and personal rule at the top", "Economia: sinistra–destra": "Economy: left–right", "Basso = sinistra, alto = destra": "Low = left, high = right", "Welfare universalistico": "Universal welfare", "Mirato contro universalistico": "Targeted versus universal", "Immigrazione": "Immigration", "Più alto = più favorevole": "Higher = more supportive", "Uguaglianza LGBT": "LGBT equality", "Anti-nazionalismo culturale": "Opposition to cultural nationalism", "Più alto = si oppone alla superiorità di un gruppo": "Higher = opposes the superiority of one group", "Populismo": "Populism", "Indice di populismo dei partiti": "Party populism index", "Anti-pluralismo": "Anti-pluralism", "Meno impegno verso le norme democratiche": "Weaker commitment to democratic norms", "Retorica anti-élite": "Anti-elite rhetoric", "Importanza della retorica anti-élite": "Weight of anti-elite rhetoric", "Toni verso gli avversari": "Tone towards opponents", "Più alto = meno attacchi personali": "Higher = fewer personal attacks", "Rifiuto della violenza": "Rejection of violence", "Più alto = la rifiuta": "Higher = rejects it", "Clientelismo": "Clientelism", "Beni mirati in cambio di voti": "Targeted goods in exchange for votes", "Legami con la società": "Ties to society", "Organizzazioni sociali collegate": "Affiliated social organisations", "Partito personale": "Personalist party", "Veicolo della volontà di un leader": "Vehicle for a leader’s will", "Coesione interna": "Internal cohesion", "Più alto = meno disaccordo visibile": "Higher = less visible disagreement", "Sinistra economica": "Economic left", "Destra economica": "Economic right", "Welfare mirato": "Targeted welfare", "Contrario all'immigrazione": "Against immigration", "Favorevole all'immigrazione": "In favour of immigration", "Contrario ai diritti LGBT": "Against LGBT rights", "Favorevole ai diritti LGBT": "In favour of LGBT rights", "Promuove la superiorità culturale": "Promotes cultural superiority", "Si oppone alla superiorità culturale": "Opposes cultural superiority", "Poco populista": "Not very populist", "Molto populista": "Very populist", "Pluralista": "Pluralist", "Anti-pluralista": "Anti-pluralist", "Retorica anti-élite assente": "No anti-elite rhetoric", "Retorica anti-élite centrale": "Central anti-elite rhetoric", "Attacca gli avversari": "Attacks opponents", "Rispetta gli avversari": "Respects opponents", "Tollera la violenza": "Tolerates violence", "Rifiuta la violenza": "Rejects violence", "Poco clientelare": "Little clientelism", "Molto clientelare": "Highly clientelist", "Pochi legami sociali": "Few social ties", "Molti legami sociali": "Many social ties", "Partito collettivo": "Collective party", "Molto disaccordo interno": "Much internal disagreement", "Molto coeso": "Very cohesive", "Meno": "Less", "Più": "More", "Autocrazia chiusa": "Closed autocracy", "Autocrazia elettorale": "Electoral autocracy", "Economia": "Economy", "Welfare": "Welfare", "Diritti LGBT": "LGBT rights", "Identità culturale": "Cultural identity", "Ritratto": "Profile", "Regimi": "Regimes", "Voto": "Vote", "Partiti": "Parties", "Temi": "Issues", "Regole": "Rules", "Posizioni": "Positions", "Nel tempo": "Over time", "Correlazioni": "Correlations", "Indicatori": "Indicators", "Regime non disponibile": "Regime not available", "Capo di Stato": "Head of state", "Capo di governo": "Head of government", "Scorri ↓": "Scroll ↓", "Chi ha vinto": "Who won", "Dove si collocano": "Where they stand", "La linea verticale segna lo zero: a sinistra o a destra in economia. Tocca un partito per seguirlo.": "The vertical line marks zero: left or right on the economy. Tap a party to follow it.", "Cosa li divide di più": "What divides them most", "I temi sono in ordine di distanza fra i partiti. Scegline uno.": "Issues are ordered by the distance between parties. Pick one.", "Le regole democratiche": "The democratic rules", "Più il punto è a destra, minore è l’impegno del partito verso le norme democratiche.": "The further right a dot is, the weaker the party’s commitment to democratic norms.", "Nessuna elezione": "No election", "Non ci sono dati sui partiti per questo momento. Sposta la linea del tempo.": "There is no party data for this point in time. Move the timeline.", "Altri": "Others", "Dato non disponibile": "Data not available", "Governo, elettorato e partiti": "Government, electorate and parties", "Al governo": "In government", "Non al governo": "Not in government", "◆ Posizione del governo (media per seggi)": "◆ Government position (seat-weighted mean)", "┃ Elettorato (media per voti)": "┃ Electorate (vote-weighted mean)", "Posizioni di governo, elettorato e partiti": "Positions of government, electorate and parties", "% seggi)": "% of seats)", "Anti-pluralismo e democrazia liberale": "Anti-pluralism and liberal democracy", "Anti-pluralismo e democrazia liberale nel tempo": "Anti-pluralism and liberal democracy over time", "Indice di democrazia liberale": "Liberal democracy index", "Anti-pluralismo del governo": "Government anti-pluralism", "Anti-pluralismo medio dei partiti (per voti)": "Average party anti-pluralism (by votes)", "Nessun dato per questa coppia": "No data for this pair", "Un pallino per partito e per elezione, grande quanto i seggi. Blu: al governo.": "One dot per party and election, sized by seats. Blue: in government.", "Un pallino per anno.": "One dot per year.", "Correlazione r =": "Correlation r =", "). Non indica una causa.": "). It does not show a cause.", "Barre in scala 0–1 sull’intervallo di ogni indicatore. Il segno nero è la media mondiale.": "Bars are scaled 0–1 over each indicator’s range. The black mark is the world average.", "Pieno: paese · tratteggio: media mondiale dei paesi": "Solid: country · dashed: world average", "Dati non disponibili": "Data not available", "Quota per fascia nel tempo": "Share by band over time", "100% = tutti i paesi, tutte le persone o tutto il territorio dell'area": "100% = all countries, people or land in the area", "Valore medio nel tempo": "Average value over time", "Nel": "In", ": persone − paesi": ": people − countries", "· territorio − paesi": "· land − countries", "Dati insufficienti per questa area.": "Not enough data for this area.", "· mediana": "· median", "Questa scala ha valori negativi: il Gini non è definito.": "This scale has negative values: the Gini is undefined.", "Gini nel tempo": "Gini over time", "Indice di Gini ·": "Gini index ·", "0 = stesso valore ovunque, 1 = massima disuguaglianza": "0 = same value everywhere, 1 = maximum inequality", "Curva della distribuzione ·": "Distribution curve ·", "Dal valore più basso al più alto: quota cumulata di paesi, persone o territorio": "From lowest to highest: cumulative share of countries, people or land", "1 quadrato = 1%": "1 square = 1%", "Area:": "Area:", "· anno": "· year", "paesi con dato": "countries with data", "Paesi": "Countries", "Persone": "People", "Territorio": "Land", "ogni paese = 1": "each country = 1", "ogni 1000 abitanti = 1": "every 1,000 people = 1", "stessa logica sulla superficie": "same logic for land area", "Torte": "Pies", "Disuguaglianza": "Inequality", "Waffle": "Waffle", "Chiudi ▸": "Close ▸", "Perché è cambiato l'indice?": "Why did the index change?", "Perché è cambiato l'indice? Scomposizione tra due anni": "Why did the index change? Breakdown between two years", "Indice": "Index", "Da": "From", ": da": ": from", "a": "to", ". Il contributo di ogni componente è Δcomponente × peso da regressione lineare sull'intero dataset (R²": ". Each component’s contribution is its change × a weight from a linear regression on the whole dataset (R²", "osservazioni). Il residuo raccoglie interazioni e non linearità.": "observations). The residual captures interactions and non-linearity.", "Servono le colonne degli indici componenti (es. v2xel_frefair, v2x_frassoc_thick…) nel file caricato.": "The loaded file needs the component index columns.", "Dati insufficienti per stimare la scomposizione.": "Not enough data to estimate the breakdown.", "Indice non disponibile in uno dei due anni.": "Index not available in one of the two years.", "Residuo e interazioni": "Residual and interactions", "Rimuovi": "Remove", "+ Aggiungi paese…": "+ Add country…", "Classifica": "Ranking", "Strisce": "Stripes", "Prima e dopo": "Before and after", "Dispersione": "Scatter", "Parallele": "Parallel", "Simili": "Similar", "Nessun dato per questo anno e area.": "No data for this year and area.", "· posizione": "· rank", "di": "of", "Passa su un punto · clic per aggiungere al confronto": "Hover a dot · click to add to the comparison", "Asse x: valore dell'indicatore · asse y: posizione (1 = valore più alto)": "x axis: indicator value · y axis: rank (1 = highest)", "Valore attuale": "Current value", "Variazione 10 anni": "10-year change", "Variazione": "Change", "Una riga per paese, una colonna per anno · clic per aggiungere al confronto": "One row per country, one column per year · click to add to the comparison", "Nessun dato per questa area.": "No data for this area.", "paesi confrontabili · variazione media: paesi": "comparable countries · average change: countries", "· persone": "· people", "Variazione sulla mappa: attiva": "Change on the map: on", "Mostra la variazione sulla mappa": "Show change on the map", "Cerchio vuoto = anno A · pieno = anno B · blu sale, rosso scende. Mostrati i 10 maggiori aumenti e le 10 maggiori diminuzioni, più i paesi scelti.": "Empty circle = year A · filled = year B · blue rises, red falls. Shows the 10 largest increases and decreases, plus chosen countries.", "Anno A": "Year A", "Anno B": "Year B", "Nessun paese con dato in entrambi gli anni.": "No country has data in both years.", "Servono almeno due indicatori disponibili.": "At least two indicators are needed.", "Asse y:": "Y axis:", "Dimensione = popolazione · linee = ultimi 25 anni dei paesi scelti": "Size = population · lines = last 25 years of chosen countries", "Servono almeno tre indicatori disponibili.": "At least three indicators are needed.", "Ogni linea è un paese nel": "Each line is a country in", "; gli assi sono scalati 0–1 sull'intervallo di ciascun indicatore. In \"Corruzione\" più alto = peggio.": "; axes are scaled 0–1 over each indicator’s range. For “Corruption”, higher = worse.", "Scegli un paese di riferimento: clic su un punto della classifica o menu in alto. Il primo scelto è il riferimento.": "Choose a reference country: click a dot in the ranking or use the menu above. The first one chosen is the reference.", "(si regolano in \"Prima e dopo\")": "(set them in “Before and after”)", "Paesi più simili a": "Countries most similar to", ", su": ", on", "indicatori disponibili, e dove sono nel": "available indicators, and where they are in", ". Confronto su tutto il mondo.": ". Compared across the whole world.", "Paese": "Country", "Somiglianza": "Similarity", "Nessuna elezione multipartitica per scegliere esecutivo o parlamento.": "No multiparty elections for the executive or parliament.", "Elezioni multipartitiche, ma senza libertà e correttezza sufficienti.": "Multiparty elections, but not free and fair enough.", "Elezioni libere e corrette, con libertà di associazione e di espressione.": "Free and fair elections, with freedom of association and expression.", "In più: stato di diritto, giudici indipendenti e vincoli all'esecutivo.": "Plus: rule of law, independent judges and limits on the executive.", "Linea del tempo": "Timeline", "Elettorato": "Electorate", "Posizione media dei partiti, pesata per i voti ricevuti a ogni elezione.": "Average party position, weighted by votes at each election.", "Governo": "Government", "Posizione media dei partiti che governano subito dopo l'elezione, pesata per i seggi.": "Average position of the parties governing right after the election, weighted by seats.", "Cerchi": "Circles", "Un cerchio per partito e per elezione; la dimensione indica la quota di voti.": "One circle per party and election; size shows vote share.", "Cerchi vuoti": "Empty circles", "Le elezioni; la dimensione indica l'affluenza.": "Elections; size shows turnout.", "Nastro grigio": "Grey ribbon", "Incertezza del modello di misura V-Dem (_codelow e _codehigh), dove disponibile.": "Uncertainty of the V-Dem measurement model, where available.", "Fascia ·": "Band ·", "Chi rappresenta lo Stato (presidente o monarca): fascia superiore sotto il grafico.": "Who represents the state (president or monarch): upper band below the chart.", "Chi guida l'esecutivo (primo ministro o presidente): fascia inferiore.": "Who leads the executive (prime minister or president): lower band.", "Scomposizione": "Breakdown", "Ultima elezione": "Latest election", "Partiti della camera bassa, ordinati per quota di voti (V-Party).": "Lower-house parties, ordered by vote share (V-Party).", "Quota di voti": "Vote share", "Percentuale di voti ottenuta dal partito.": "Share of votes won by the party.", "Quota di seggi": "Seat share", "Percentuale di seggi ottenuta dal partito.": "Share of seats won by the party.", "Partiti ed elezioni": "Parties and elections", "Posizione dei partiti": "Party positions", "Valore V-Party di ogni partito sull'indicatore scelto (scala del modello, circa da −5 a +5).": "Each party’s V-Party value on the chosen indicator (model scale, about −5 to +5).", "Media delle posizioni dei partiti pesata per i voti.": "Vote-weighted average of party positions.", "Governo e opposizione": "Government and opposition", "Governo: partiti al governo subito dopo l'elezione. Opposizione: partiti all'opposizione o con sostegno esterno.": "Government: parties in government right after the election. Opposition: parties in opposition or giving outside support.", "Cerco i CSV nella stessa cartella…": "Looking for the CSVs in the same folder…", "Errore nella lettura dei file:": "Error reading the files:", "Seleziona o trascina qui i file CSV.": "Select or drop the CSV files here.", "Carica i tuoi CSV: i dati restano nel browser e non vengono inviati da nessuna parte.": "Load your CSVs: the data stays in your browser and is not sent anywhere.", "Scegli i file": "Choose files", "Per saltare questo passaggio, metti i quattro file nella stessa cartella dell'HTML e servila con": "To skip this step, put the four files in the same folder as the HTML and serve it with", "è il partito più votato": "won the most votes", "Ogni punto vale l’1% dei seggi.": "Each dot is 1% of seats.", "La democrazia nel mondo": "Democracy in the world", "dai dati alla conoscenza": "from data to knowledge", "Entra": "Enter", "Benvenuto": "Welcome", "Questa pagina racconta elezioni, partiti e democrazia nel mondo con i dati V-Dem e V-Party. Bastano pochi passi per orientarti.": "This page tells the story of elections, parties and democracy around the world with V-Dem and V-Party data. A few steps will get you oriented.", "Scegli l’area": "Choose an area", "Guarda il mondo intero oppure avvicinati a una regione.": "See the whole world or zoom into a region.", "Scegli l’indicatore": "Choose an indicator", "Apri il menu per cambiare la variabile che colora la mappa, o scorri con le frecce.": "Open the menu to change what colours the map, or step through with the arrows.", "Esplora la mappa": "Explore the map", "Passa su un paese per leggerne il valore. Con un clic entri nella sua pagina: scorrendo trovi regimi, partiti, grafici e glossario.": "Hover a country to read its value. Click to open its page: scroll to find regimes, parties, charts and a glossary.", "Leggi la legenda": "Read the legend", "Il colore più scuro indica valori più alti. In grigio i paesi senza dati.": "Darker colours mean higher values. Countries without data are grey.", "Viaggia nel tempo": "Travel through time", "Trascina il cursore per cambiare anno, o premi play.": "Drag the slider to change year, or press play.", "Vai oltre": "Go further", "“Il mondo in cifre” riassume i dati, “Confronto tra paesi” li affianca, “Rotte” accende o spegne le animazioni.": "“The world in numbers” summarises the data, “Compare countries” sets them side by side, “Routes” turns the animations on or off.", "Salta": "Skip", "Indietro": "Back", "Avanti": "Next", "Fine": "Done" };
         let LANG = 'it'; try { LANG = localStorage.getItem('lingua') === 'en' ? 'en' : 'it' } catch (e) { }
         document.documentElement.lang = LANG;
         const titolo = () => { document.title = LANG === 'en' ? 'The world votes — V-Dem & V-Party Atlas' : 'Il mondo al voto — Atlante V-Dem & V-Party' }; titolo();
@@ -1728,7 +2583,8 @@ ${mode === 'rank' && html`<${Rank} ...${pr}/>`}${mode === 'strip' && html`<${Str
         function YearCtl({ year, setYear, play, setPlay, fast, setFast }) {
             const run = f => { if (play && fast === f) return setPlay(false); if (year >= DB.ymax) setYear(Y0); setFast(f); setPlay(true) };
             const btn = (f, label, d) => html`<button className="pl" aria-label=${label} title=${label} onClick=${() => run(f)}>${play && fast === f ? '❚❚' : html`<svg width="14" height="12" viewBox="0 0 14 12" aria-hidden="true" style=${{ display: 'block', margin: 'auto' }}><path d=${d} fill="currentColor"/></svg>`}</button>`;
-            return html`<div style=${{ display: 'flex', alignItems: 'center', gap: 10 }}>${btn(false, 'Play', 'M3 1L12 6L3 11Z')}${btn(true, 'Avanti veloce (2×)', 'M0 1L7 6L0 11ZM7 1L14 6L7 11Z')}<input type="range" aria-label="Anno" min=${Y0} max=${DB.ymax} value=${year} onChange=${e => setYear(+e.target.value)} style=${{ flex: 1 }}/><b>${year}</b></div>` }
+            return html`<div style=${{ display: 'flex', alignItems: 'center', gap: 10 }}>${btn(false, 'Play', 'M3 1L12 6L3 11Z')}${btn(true, 'Avanti veloce (2×)', 'M0 1L7 6L0 11ZM7 1L14 6L7 11Z')}<input type="range" aria-label="Anno" min=${Y0} max=${DB.ymax} value=${year} onChange=${e => setYear(+e.target.value)} style=${{ flex: 1 }}/><b>${year}</b></div>`
+        }
 
         function Loader({ onData }) {
             const [st, setSt] = useState({}), [msg, setMsg] = useState('Cerco i CSV nella stessa cartella…');
@@ -1745,15 +2601,15 @@ ${mode === 'rank' && html`<${Rank} ...${pr}/>`}${mode === 'strip' && html`<${Str
 
         /* Rotte animate. Coordinate: [longitudine, latitudine] */
         const SHIPS = [
-            [[3.5,52],[1.5,51],[-2,50],[-6,49.3],[-20,48],[-40,43],[-60,40.5],[-73,40]],
-            [[-46,-25],[-30,-30],[0,-35],[18,-36],[30,-36],[50,-28],[56,-14],[68,10],[72,18.5]],
-            [[104,1.2],[100,3.5],[95,6],[81,5],[65,11],[52,13],[45,12],[43.4,12.6],[41,16],[38,21],[34,27],[32.5,30],[32.3,31.5],[28,33],[20,34.5],[12,37.3],[10,38],[3,37.6],[-2,36.2],[-5.6,35.9]],
-            [[123,31],[130,30],[142,34],[170,42],[-170,43],[-140,38],[-119,33.5]],
-            [[-72,-33],[-100,-35],[-140,-37],[-172,-33],[168,-33],[152,-34]]
+            [[3.5, 52], [1.5, 51], [-2, 50], [-6, 49.3], [-20, 48], [-40, 43], [-60, 40.5], [-73, 40]],
+            [[-46, -25], [-30, -30], [0, -35], [18, -36], [30, -36], [50, -28], [56, -14], [68, 10], [72, 18.5]],
+            [[104, 1.2], [100, 3.5], [95, 6], [81, 5], [65, 11], [52, 13], [45, 12], [43.4, 12.6], [41, 16], [38, 21], [34, 27], [32.5, 30], [32.3, 31.5], [28, 33], [20, 34.5], [12, 37.3], [10, 38], [3, 37.6], [-2, 36.2], [-5.6, 35.9]],
+            [[123, 31], [130, 30], [142, 34], [170, 42], [-170, 43], [-140, 38], [-119, 33.5]],
+            [[-72, -33], [-100, -35], [-140, -37], [-172, -33], [168, -33], [152, -34]]
         ];
-        const PLANES = [[[12.3,41.8],[-73.8,40.6]], [[-.5,51.5],[104,1.4]], [[55.4,25.3],[-46.5,-23.4]], [[139.8,35.5],[-118.4,33.9]], [[-77.1,-12],[-3.6,40.5]], [[36.9,-1.3],[121.8,31.1]]];
+        const PLANES = [[[12.3, 41.8], [-73.8, 40.6]], [[-.5, 51.5], [104, 1.4]], [[55.4, 25.3], [-46.5, -23.4]], [[139.8, 35.5], [-118.4, 33.9]], [[-77.1, -12], [-3.6, 40.5]], [[36.9, -1.3], [121.8, 31.1]]];
         // inclinazione orbitale e probabilità
-        const ORBITS = [[51.6,.4],[53,.25],[70,.2],[28.5,.15]];
+        const ORBITS = [[51.6, .4], [53, .25], [70, .2], [28.5, .15]];
         const ICON = {
             ship: '<path d="M-10-4H4L11 0L4 4H-10Z"/>',
             plane: '<path d="M11 0Q10-2 7-2H3L-3-11H-6L-3-2H-7L-9-5H-11L-10 0L-11 5H-9L-7 2H-3L-6 11H-3L3 2H7Q10 2 11 0Z"/>',
@@ -1761,7 +2617,7 @@ ${mode === 'rank' && html`<${Rank} ...${pr}/>`}${mode === 'strip' && html`<${Str
         };
         // secondi di permanenza della scia e numero di sfumature
         const TAIL = { ship: 9, plane: 5, sat: 3.5 }, FADE = 12;
-        const DASH = { ship: ['1 5','8 4','3 3','12 4 2 4','5 6'], plane: ['6 6','2 4','10 5','4 3 1 3','14 6','3 7'] };
+        const DASH = { ship: ['1 5', '8 4', '3 3', '12 4 2 4', '5 6'], plane: ['6 6', '2 4', '10 5', '4 3 1 3', '14 6', '3 7'] };
         const gc = pts => pts.slice(1).flatMap((b, i) => { const a = pts[i], f = d3.geoInterpolate(a, b), n = Math.max(2, Math.ceil(d3.geoDistance(a, b) * 60)); return d3.range(i ? 1 : 0, n + 1).map(j => f(j / n)) });
         function satTrack() {
             let r = Math.random(), inc = ORBITS.find(o => (r -= o[1]) <= 0)?.[0] ?? 51.6;
@@ -1842,9 +2698,11 @@ ${mode === 'rank' && html`<${Rank} ...${pr}/>`}${mode === 'strip' && html`<${Str
             return html`<div className="scr"><div className="hd"><h3>Governo, elettorato e partiti</h3>${THEMES.filter(t => DB.avail[t[0]]).map(t => html`<button key=${t[0]} className=${'bt' + (code === t[0] ? ' on' : '')} onClick=${() => setCode(t[0])}>${t[1]}</button>`)}</div>
 <svg className="art" viewBox="0 0 800 460" role="img" aria-label="Posizioni di governo, elettorato e partiti">
 ${d3.range(-m, m + 1).map(v => html`<g key=${v}>${seg(`M${X(v)} 15V400`, v ? 1 : 2, v ? .12 : 1)}${txt(X(v), 418, v)}</g>`)}
-${E.map((e, i) => { const y = 15 + rh * (i + .5), st = posStats(e.L, code); return html`<g key=${e.y}>${txt(58, y + 4, e.y, 'end')}${seg(`M70 ${y}H770`, 1, .2)}
+${E.map((e, i) => {
+                const y = 15 + rh * (i + .5), st = posStats(e.L, code); return html`<g key=${e.y}>${txt(58, y + 4, e.y, 'end')}${seg(`M70 ${y}H770`, 1, .2)}
 ${e.L.filter(p => p.x[code] !== undefined).map((p, j) => html`<circle key=${j} cx=${X(p.x[code])} cy=${y} r=${4 + Math.sqrt(p.s || p.v || 0) * .9} fill=${isG(p) ? '#2563EB' : '#b4b4b4'} fillOpacity=".85" stroke="#000"><title>${p.n}: ${p.x[code].toFixed(2)} (${(p.s || 0).toFixed(1)}% seggi)</title></circle>`)}
-${st.E === st.E && seg(`M${X(st.E)} ${y - 17}v34`, 4)}${st.G === st.G && html`<path d=${`M${X(st.G)} ${y - 12}l10 12l-10 12l-10-12Z`} fill="#FCD34D" stroke="#000" strokeWidth="2"/>`}</g>` })}
+${st.E === st.E && seg(`M${X(st.E)} ${y - 17}v34`, 4)}${st.G === st.G && html`<path d=${`M${X(st.G)} ${y - 12}l10 12l-10 12l-10-12Z`} fill="#FCD34D" stroke="#000" strokeWidth="2"/>`}</g>`
+            })}
 ${txt(70, 448, '← ' + tr(ends[0]), 'start')}${txt(770, 448, tr(ends[1]) + ' →', 'end')}</svg>
 <div className="key"><span><i style=${{ background: '#2563EB' }}></i>Al governo</span><span><i style=${{ background: '#b4b4b4' }}></i>Non al governo</span><span>◆ Posizione del governo (media per seggi)</span><span>┃ Elettorato (media per voti)</span></div></div>`;
         }
@@ -1913,7 +2771,7 @@ ${!P.length && txt(400, 200, 'Nessun dato per questa coppia')}${txt(780, 440, tr
             const total = Math.max(100, d3.sum(L, p => p.s || p.v)), dots = []; let acc = 0;
             L.forEach(p => { const a = Math.round(acc / total * 100); acc += p.s || p.v; const n = Math.round(acc / total * 100) - a; for (let j = 0; j < n; j++) dots.push({ p, j }) });
             while (dots.length < 100) dots.push({ p: null });
-            const seats = []; [[150, 19], [176, 22], [202, 26], [228, 33]].forEach(([r, n]) => d3.range(n).forEach(i => { const a = Math.PI * (1 - i / (n - 1)); seats.push([a, 300 + r * Math.cos(a), 330 - r * Math.sin(a)]) })); seats.sort((a, b) => b[0] - a[0]);
+            const seats = [];[[150, 19], [176, 22], [202, 26], [228, 33]].forEach(([r, n]) => d3.range(n).forEach(i => { const a = Math.PI * (1 - i / (n - 1)); seats.push([a, 300 + r * Math.cos(a), 330 - r * Math.sin(a)]) })); seats.sort((a, b) => b[0] - a[0]);
             const anti = S.code === 'v2xpa_antiplural', placed = L.filter(p => p.x[S.code] !== undefined).sort((a, b) => a.x[S.code] - b.x[S.code]);
             const m = anti ? 1 : Math.ceil(Math.max(3, d3.max(placed, p => Math.abs(p.x[S.code])) || 0)), X = v => 50 + (anti ? v : (v + m) / (2 * m)) * 500;
             const ticks = anti ? [0, .25, .5, .75, 1] : d3.range(-m, m + 1);
@@ -2007,8 +2865,9 @@ ${S && (() => { const g = Array.isArray(sec) ? { h: 'Le variabili', L: sec.map(c
 <${Rail} I=${I} reg=${reg} year=${year} open=${pn === 'a'} tabs=${tabs} hide=${sel !== null}/>
 <${Cmp} I=${I} reg=${reg} year=${year} open=${pn === 'b'} tabs=${tabs} hide=${sel !== null} cm=${cm} setCm=${setCm}/>
 <section className="panel np">${S && (() => {
-const cats = CATS.map(([n], k) => { const rows = rowsFor(k, S.iso); return rows.length ? { k, n, rows: rows.map((r, j) => ({ l: r.I.l, t: r.t, w: r.w, v: fmt(r.v, r.I), col: pc(k, j, rows.length) })) } : null }).filter(Boolean);
-return html`<${Story} key=${S.iso} iso=${S.iso} year=${year} cats=${cats} onSec=${setSec}/>` })()}</section>
+                    const cats = CATS.map(([n], k) => { const rows = rowsFor(k, S.iso); return rows.length ? { k, n, rows: rows.map((r, j) => ({ l: r.I.l, t: r.t, w: r.w, v: fmt(r.v, r.I), col: pc(k, j, rows.length) })) } : null }).filter(Boolean);
+                    return html`<${Story} key=${S.iso} iso=${S.iso} year=${year} cats=${cats} onSec=${setSec}/>`
+                })()}</section>
 </div>
 <footer className="time"><${YearCtl} year=${year} setYear=${setYear} play=${play} setPlay=${setPlay} fast=${fast} setFast=${setFast}/>
 <div className="ticks" aria-hidden="true">${ys.filter(y => y % 20 === 0).map(y => { const f = (y - Y0) / (DB.ymax - Y0); return html`<span key=${y} style=${{ left: 'calc(8px + (100% - 16px) * ' + f + ')' }}>${y}</span>` })}</div></footer>
